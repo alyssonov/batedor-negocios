@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-11-29
+
+Filtro: 25 lidos, 1 stealth eliminado. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
+
+1. LEELO LTD | https://www.leelo-ai.com/ | https://trustmrr.com/startup/leelo-ltd | $3,025 (26 de 30 dias; maior dia 13%) | Stripe | vazio (TrustMRR) | 2026-11-29 | 19/25 (pagamentos 5, crescimento 4, encaixe 4, demanda 4, vender só 2) | **steal-ready** (ressalva: parte do salto pode ser de ofertas vitalícias de Black Friday)
+2. Reelpay | https://whop.com/reelpay-inc | https://trustmrr.com/startup/reelpay-where-brands-meet-creators | $3,900 (2 de 30 dias; $1,950 em 03/11) | Whop | vazio | 2026-11-29 | 7/25 (1/1/2/2/1) | não (marketplace de criadores UGC, ou seja, serviço; dois pagamentos grandes; $0 nos últimos 7 dias)
+
+Atualização dos anteriores: Tangible $5,125 (26 de 30 dias), Mirage $2,708 (10 de 30 dias), Antwork $1,713 (18 de 30 dias, MRR $511), Lowdeo $1,717. Faceless Vidz está em $35,816, acima do teto.
+
 ## 2026-11-28
 
 Filtro: 25 lidos, 1 stealth eliminado. 1 novo dentro de US$ 1 mil a 20 mil, que **não passa no Teste final**. **Nenhum vencedor novo.**
