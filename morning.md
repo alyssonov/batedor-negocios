@@ -1,24 +1,33 @@
-# Bom dia! Resumo de 2026-11-29 (Diária)
+# Bom dia! Resumo de 2026-11-30 (Semanal)
 
-## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **2 vencedores novos** no filtro, e um deles é steal-ready.
-2. **LEELO** (19/25): estúdio de voz por IA com 1.163 vozes, com pagamento em 26 de 30 dias e novembro em $3,007. A ficha está em `sheets/leelo-ltd-2026-11-29.md`. A ressalva é que parte deve ser "lifetime deal" de Black Friday.
-3. **Tangible** chegou a $5,125 (26 de 30 dias), e **Antwork** subiu para $1,713 (18 de 30 dias, MRR $511).
+## A semana em 3 linhas
+1. Li os 25 negócios do TrustMRR. Há **1 vencedor novo** no filtro: **Woday** (20/25), um planner para Mac de pagamento único, com $16,134 em 30 dias e pagamento em 29 de 30 dias. A ressalva é que o fundador tem 26,7 mil seguidores no X.
+2. O padrão das últimas 4 semanas se confirma: **apps de desktop com pagamento único** (lumabar, Woday, TapNoise, Nagomi) vendem bem e todo dia, e o lumabar provou que funciona sem audiência.
+3. Os vencedores recentes seguem estáveis: **Tangible** com $5,833 (Natal), **LEELO** com $3,367 e **Antwork** com $1,923 (MRR $549).
 
-## Vencedores novos
-1. **LEELO** com 19/25, **$3,025** em 30 dias (Stripe) e pagamento em **26 de 30 dias**. MRR de $397 em 16 assinaturas, e o fundador tem 0 seguidores no X.
-   - **WHY THIS COULD FAIL:** o salto pode ser de ofertas vitalícias, a concorrência é gigante (ElevenLabs, Play.ht, Murf), depende do custo de API de voz e o produto está virando commodity.
-2. **Reelpay** com 7/25, **$3,900** em 30 dias (Whop) e pagamento em 2 de 30 dias. Liga marcas a criadores de vídeos UGC.
-   - **WHY THIS COULD FAIL:** é marketplace de serviço, teve só dois pagamentos grandes e $0 nos últimos 7 dias.
+## Ranking dos vencedores ativos (pelos dados mais recentes)
 
-## A ficha em 5 linhas (`sheets/leelo-ltd-2026-11-29.md`)
-1. **Demanda:** locução e dublagem sem estúdio, para YouTube, podcasts, audiolivros, cursos e URA.
-2. **Oferta:** grátis com 1.000 créditos, planos de US$ 19 a 299 por mês, pagamento único a partir de US$ 9 e ofertas vitalícias a partir de US$ 79, pago via Stripe.
-3. **Canais:** vazio no TrustMRR. O site tem páginas por caso de uso (SEO).
-4. **Meu ângulo:** URA para pequenas empresas, plugins para editores de vídeo e dublagem de cursos online por minuto.
-5. **Versão Brasil:** dublagem de cursos para infoprodutores via Hotmart ou Kiwify, com a *sugestão* de R$ 49 a 199 por mês. Não pesquisei a demanda BR.
+| # | Negócio | Receita em 30 dias | Dias com pagamento | Observação |
+|---|---|---|---|---|
+| 1 | **lumabar** | $17,525 (dado de 22/11) | 29 de 30 | Dock para Windows, sem audiência. Plano pronto. |
+| 2 | **Scalereach** | $15,233 (dado de 22/11) | 29 de 30 | Cortes de vídeo com IA, MRR $6,621 |
+| 3 | **Woday** | $16,134 | 29 de 30 | Planner para Mac, **com audiência** |
+| 4 | **Tangible** | $5,833 | 26 de 30 | Fotolivro por IA, sazonal |
+| 5 | **LEELO** | $3,367 | 26 de 30 | Voz por IA |
+| 6 | **Antwork** | $1,923 | 19 de 30 | Agendador por MCP, o melhor encaixe para programador |
+
+## Vencedor novo
+1. **Woday** com 20/25, **$16,134** em 30 dias (Polar) e pagamento em **29 de 30 dias**. US$ 19 em pagamento único.
+   - **WHY THIS COULD FAIL:** o fundador tem 26,7 mil seguidores no X, há muitos concorrentes (Notion Calendar, Fantastical e os apps da Apple), é um pico de lançamento de 1 mês e não tem receita recorrente.
+
+## A ficha em 5 linhas (`sheets/woday-2026-11-30.md`)
+1. **Demanda:** agenda, tarefas e notas em apps separados atrapalham o dia. O site diz "700+ usuários de Mac".
+2. **Oferta:** US$ 19 em pagamento único, vitalício, 2 dispositivos, reembolso em 14 dias, pago via Polar.
+3. **Canais:** content marketing, SEO, X e Threads (TrustMRR), ou seja, a audiência do fundador.
+4. **Meu ângulo:** versão Windows, venda pela Microsoft Store e um planner de nicho (estudantes, freelancers, pais).
+5. **Versão Brasil:** planner para vestibular e concurso, com Pix e a *sugestão* de R$ 39 a 59. Não pesquisei a demanda BR.
 
 ## Esperando sua resposta
-- **Plano:** diga "começa a fase 0" para o lumabar, ou peça um plano para o **Antwork** ou o **LEELO**.
+- **Decisão:** depois de 4 semanas, o padrão "app de desktop com pagamento único" é o mais consistente. Diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **Antwork**.
 - Você topa nichos de trading (Chart Scanner AI)?
 - O `.claude/settings.json` com a liberação do push ainda não foi atualizado.

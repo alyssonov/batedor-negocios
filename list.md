@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-11-30 (Semanal)
+
+Filtro: 25 lidos, 1 stealth eliminado. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
+
+1. Woday | https://woday.app/ | https://trustmrr.com/startup/woday | $16,134 (29 de 30 dias; maior dia 8%) | Polar | Content marketing, SEO, X, Threads (TrustMRR) | 2026-11-30 | 20/25 (pagamentos 5, crescimento 5, encaixe 5, demanda 4, vender só 1) | **steal-ready com ressalva forte** (o fundador tem **26.682 seguidores no X**, e os canais são conteúdo; não passa na pergunta "venderia sem a audiência do fundador?")
+
+Dados estranhos: ATELIER NUAGE mostra $0 em 30 dias na seção Revenue, mas MRR de $12,293 em 731 assinaturas e $1,145,045 de "all time". Os números não batem entre si, e o negócio é de relógios, com site sendo uma página do LinkedIn. Fica fora.
+Atualização dos anteriores: Tangible $5,833 (26 de 30 dias), LEELO $3,367 (26 de 30 dias), Mirage $2,728, Antwork $1,923 (19 de 30 dias, MRR $549), Lowdeo $1,732. Reelpay subiu para $6,350, mas ainda com pagamento em só 3 de 30 dias.
+
 ## 2026-11-29
 
 Filtro: 25 lidos, 1 stealth eliminado. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
