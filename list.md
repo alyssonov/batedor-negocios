@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-01
+
+Filtro: 25 lidos, 1 stealth eliminado. **Nenhum vencedor novo.** Todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (todos abaixo de US$ 1 mil):
+- Runsonwhat: $849, com pagamento em 4 de 30 dias e MRR de $800 em 3 assinaturas. Mostra quais empresas usam qual software, a partir de US$ 199 por mês.
+- Bridgly: $820, com pagamento em 13 de 30 dias.
+- WinkLingo: $745, com pagamento em 9 de 30 dias, e o fundador tem 6.076 seguidores no X.
+
+Atualização dos anteriores: Woday $16,926 (**30 de 30 dias**), LEELO $4,024 (26 de 30 dias), posts.design $4,128, Mirage $2,768, Antwork $2,103 (19 de 30 dias, MRR $579), Lowdeo $1,732. Tangible saiu do top 25.
+
 ## 2026-11-30 (Semanal)
 
 Filtro: 25 lidos, 1 stealth eliminado. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
