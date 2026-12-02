@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-02
+
+Filtro: 25 lidos, 1 stealth eliminado. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
+
+1. ByeCut: AI Video Editor | https://apps.apple.com/us/app/byecut-ai-video-editor/id6813083215 | https://trustmrr.com/startup/byecut | $1,111 (18 de 30 dias; maior dia 12%) | RevenueCat | App Store Optimization, Instagram, Meta Ads (TrustMRR) | 2026-12-02 | 20/25 (pagamentos 4, crescimento 5, encaixe 4, demanda 4, vender só 3) | **steal-ready**
+2. Mes Leads | https://mesleads.com/ | https://trustmrr.com/startup/mes-leads | $1,217 (8 de 30 dias; maior dia 26%) | Whop | SEO, LinkedIn, Reddit, Cold calling, Cold email, Boca a boca, Afiliados (TrustMRR) | 2026-12-02 | 15/25 (2/4/3/4/2) | não (dados de contato B2B de empresas francesas; risco de privacidade e canais de venda ativa)
+
+Atualização dos anteriores: LEELO $4,521 (26 de 30 dias), posts.design $4,164, Mirage $2,868, Antwork $2,144 (MRR $617), Lowdeo $1,747 (MRR $1,423).
+
 ## 2026-12-01
 
 Filtro: 25 lidos, 1 stealth eliminado. **Nenhum vencedor novo.** Todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.

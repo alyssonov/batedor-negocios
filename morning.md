@@ -1,19 +1,22 @@
-# Bom dia! Resumo de 2026-12-01 (Diária)
-
-**Nenhum vencedor novo hoje.** Todos os negócios dentro do filtro já estavam no `list.md`.
+# Bom dia! Resumo de 2026-12-02 (Diária)
 
 ## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram.
-2. **Woday** chegou a $16,926, com pagamento em **30 de 30 dias**. **LEELO** subiu para $4,024 e **Antwork** para $2,103 (MRR $579, crescendo devagar e sempre).
-3. Os novos mais próximos estão todos abaixo de US$ 1 mil.
+1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **2 vencedores novos** no filtro, e um deles é steal-ready.
+2. **ByeCut** (20/25): app de iPhone que edita vídeo falado sozinho (corta silêncios, vícios e erros), com MRR de $1,111 em 35 assinaturas, e o fundador tem 9 seguidores no X. A ficha está em `sheets/byecut-2026-12-02.md`.
+3. Os anteriores seguem subindo: **LEELO** com $4,521 (26 de 30 dias), **Antwork** com $2,144 (MRR $617) e **Lowdeo** com MRR de $1,423.
 
-## Os 3 mais próximos (novos)
-1. **Runsonwhat:** $849 em 30 dias, pagamento em 4 de 30 dias, MRR de $800 em só 3 assinaturas. Descobre quais empresas usam quais softwares, a partir de US$ 199 por mês.
-   - **WHY THIS COULD FAIL:** está abaixo do piso, tem poucos clientes grandes (3 assinaturas) e é um mercado com gigantes (BuiltWith, Wappalyzer).
-2. **Bridgly:** $820 em 30 dias, pagamento em 13 de 30 dias. Vende APIs de dados de redes sociais.
-   - **WHY THIS COULD FAIL:** está abaixo do piso e tem risco legal e de bloqueio na coleta de dados.
-3. **WinkLingo:** $745 em 30 dias, pagamento em 9 de 30 dias.
-   - **WHY THIS COULD FAIL:** está abaixo do piso, e o fundador tem 6 mil seguidores no X.
+## Vencedores novos
+1. **ByeCut** com 20/25, **$1,111** em 30 dias (RevenueCat) e pagamento em **18 de 30 dias**. Planos de US$ 19,99 a 199,99 por mês.
+   - **WHY THIS COULD FAIL:** CapCut e Descript já fazem isso (alguns de graça), a base é pequena (35 assinaturas, 3 avaliações), o crescimento pode depender de Meta Ads pago e criador costuma cancelar.
+2. **Mes Leads** com 15/25, **$1,217** em 30 dias (Whop) e pagamento em 8 de 30 dias. Vende contatos (e-mail e celular) de decisores de empresas francesas.
+   - **WHY THIS COULD FAIL:** vender dados pessoais de contato tem risco de privacidade (GDPR), os canais são de venda ativa (cold call, cold email) e os pagamentos são poucos e irregulares.
+
+## A ficha em 5 linhas (`sheets/byecut-2026-12-02.md`)
+1. **Demanda:** criadores perdem horas cortando pausas e erros de vídeos falados. O app tem nota 5.0, mas com só 3 avaliações.
+2. **Oferta:** app grátis com assinaturas de US$ 19,99, 39,99, 99,99 e 199,99 por mês, pagas na App Store.
+3. **Canais:** App Store Optimization, Instagram e Meta Ads (TrustMRR).
+4. **Meu ângulo:** corte de aulas para professores e cursos, versão web e desktop vendida por SEO e cobrança por minuto de vídeo.
+5. **Versão Brasil:** cortar "né", "tipo" e "então" para infoprodutores, com a *sugestão* de R$ 39 a 99 por mês, via Hotmart ou Kiwify. Não pesquisei a demanda BR.
 
 ## Esperando sua resposta
 - **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **Antwork**.
