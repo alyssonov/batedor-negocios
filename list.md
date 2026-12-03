@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-03
+
+Filtro: 25 lidos, 1 stealth eliminado. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
+
+1. Pokey | https://pokeyapp.com/ | https://trustmrr.com/startup/pokey | $2,413 (24 de 30 dias; maior dia 16%) | Polar | X, YouTube (TrustMRR); destaque no Macapp Supply e no On My Menubar e reações em vídeo citadas no site | 2026-12-03 | 18/25 (pagamentos 5, crescimento 2, encaixe 5, demanda 3, vender só 3) | **steal-ready** (no limite; as vendas estão caindo depois do pico de novembro)
+2. Lumina Frontier | https://www.luminafrontier.ai/ | https://trustmrr.com/startup/lumina-frontier | $4,757 (2 de 30 dias; **$3,252 em 02/12**) | Stripe | Content, Newsletter, SEO, LinkedIn, Cold email, E-mail (TrustMRR) | 2026-12-03 | 8/25 (1/2/2/2/1) | não (dia de sorte; marketing por IA para hotéis, venda B2B)
+
+Atualização dos anteriores: posts.design $4,200, Mirage $3,010 (14 de 30 dias), Lowdeo $1,747 (MRR $1,418), ByeCut $1,165 (MRR $1,165, 38 assinaturas). LEELO e Antwork saíram do top 25 hoje.
+
 ## 2026-12-02
 
 Filtro: 25 lidos, 1 stealth eliminado. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
