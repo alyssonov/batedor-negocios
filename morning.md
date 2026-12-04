@@ -1,22 +1,19 @@
-# Bom dia! Resumo de 2026-12-03 (Diária)
+# Bom dia! Resumo de 2026-12-04 (Diária)
+
+**Nenhum vencedor novo forte hoje.** O único novo dentro do filtro (WinkLingo, 15/25) ficou abaixo do corte.
 
 ## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **2 vencedores novos** no filtro, e um deles é steal-ready, no limite.
-2. **Pokey** (18/25): app de US$ 4.99 que transforma o cursor do Mac numa mãozinha que "cutuca", para apresentações. Teve pagamento em 24 de 30 dias, mas as vendas estão caindo depois do viral de novembro. A ficha está em `sheets/pokey-2026-12-03.md`.
-3. **ByeCut** subiu para MRR de $1,165 (38 assinaturas). LEELO e Antwork saíram do top 25 hoje.
+1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. A sessão foi reiniciada num contêiner novo, recriei as ferramentas de análise e os arquivos do repositório estão intactos.
+2. **WinkLingo** passou de US$ 1 mil ($1,075), mas o fundador tem 6 mil seguidores no X, a receita é quase toda de planos vitalícios (MRR de $26) e o produto indexa trechos de filmes, com risco de direitos autorais.
+3. Os anteriores seguem estáveis: **LEELO** com $4,585 (27 de 30 dias), **Mirage** com $3,230, **Pokey** com $2,433 (25 de 30 dias) e **ByeCut** com MRR de $1,125.
 
-## Vencedores novos
-1. **Pokey** com 18/25, **$2,413** em 30 dias (Polar) e pagamento em **24 de 30 dias**. O fundador tem 79 seguidores no X.
-   - **WHY THIS COULD FAIL:** o pico viral está passando ($2,330 em novembro contra $82 em dezembro), é produto de novidade, o ticket é de US$ 4.99 e há concorrentes grátis (Presentify, KeyCastr).
-2. **Lumina Frontier** com 8/25, **$4,757** em 30 dias (Stripe) e pagamento em 2 de 30 dias. É marketing por IA para hotéis.
-   - **WHY THIS COULD FAIL:** $3,252 caíram num único dia (02/12), e é venda B2B para hotéis.
-
-## A ficha em 5 linhas (`sheets/pokey-2026-12-03.md`)
-1. **Demanda:** o cursor some em apresentações e telas compartilhadas. Quem testou reagiu com "I need this" e "I love it" (citações do site).
-2. **Oferta:** US$ 4.99 em pagamento único, sem teste, reembolso em 14 dias, só macOS, pago via Polar.
-3. **Canais:** X e YouTube (TrustMRR), e destaques em diretórios de apps de Mac.
-4. **Meu ângulo:** ferramenta para professores e cursos, versão Windows na Microsoft Store e um pacote de ferramentas de apresentação por US$ 9 a 15.
-5. **Versão Brasil:** Pix via Kiwify, com a *sugestão* de R$ 19 a 29, para professores e infoprodutores. Não pesquisei a demanda BR.
+## Os 3 mais próximos (novos)
+1. **WinkLingo:** $1,075 em 30 dias, pagamento em 11 de 30 dias. Buscador de falas de filmes, séries e YouTube, com mais de 200 milhões de trechos.
+   - **WHY THIS COULD FAIL:** depende da audiência do fundador (6 mil seguidores no X), tem risco de direitos autorais por usar trechos de filmes e a recorrência é quase zero.
+2. **Bridgly:** $870 em 30 dias, pagamento em 14 de 30 dias. Vende APIs prontas de dados de redes sociais.
+   - **WHY THIS COULD FAIL:** está abaixo do piso e tem risco de bloqueio e legal na coleta de dados.
+3. **Deframer:** $711 em 30 dias, pagamento em 13 de 30 dias. Converte sites feitos no Framer em projetos de código (Next.js, Astro, Vite).
+   - **WHY THIS COULD FAIL:** está abaixo do piso, depende de uma única plataforma (Framer) e a receita de dezembro caiu para $25.
 
 ## Esperando sua resposta
 - **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **Antwork**.

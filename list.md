@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-04
+
+Filtro: 25 lidos, 1 stealth eliminado. 1 novo dentro de US$ 1 mil a 20 mil, que **não é steal-ready**. **Nenhum vencedor novo forte.**
+
+1. WinkLingo | https://winklingo.com/ | https://trustmrr.com/startup/winklingo | $1,075 (11 de 30 dias; maior dia 25%) | Stripe | SEO, Content, X, YouTube, Reddit (TrustMRR) | 2026-12-04 | 15/25 (pagamentos 3, crescimento 4, encaixe 3, demanda 3, vender só 2) | não (o fundador tem 6.076 seguidores no X; MRR de só $26, então a receita é quase toda de planos vitalícios; indexa trechos de filmes e séries, com risco de direitos autorais)
+
+Mais próximos entre os novos (abaixo de US$ 1 mil): Bridgly ($870, 14 de 30 dias), Deframer ($711, 13 de 30 dias; converte sites do Framer em código Next.js e Astro) e HARRY THE BLAZE ($357, 27 de 30 dias).
+Atualização dos anteriores: LEELO $4,585 (27 de 30 dias), posts.design $4,236, Mirage $3,230 (15 de 30 dias), Pokey $2,433 (25 de 30 dias), Lowdeo $1,747 (MRR $1,417), ByeCut $1,125 (MRR $1,125).
+
 ## 2026-12-03
 
 Filtro: 25 lidos, 1 stealth eliminado. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
