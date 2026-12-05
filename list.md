@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-05
+
+Filtro: 25 lidos, 1 stealth eliminado. 2 novos dentro de US$ 1 mil a 20 mil, **nenhum steal-ready**.
+
+1. Detent | https://detentui.com/ | https://trustmrr.com/startup/detent | $1,188 (10 de 30 dias; maior dia 17%) | Dodo Payments | SEO, X, Blog (TrustMRR); listado no diretório oficial do shadcn, segundo o site | 2026-12-05 | 16/25 (pagamentos 3, crescimento 3, encaixe 2, demanda 4, vender só 4) | não (é um kit de componentes React para apps de IA a US$ 99, cujo valor está no **design**, que você não faz; cerca de 12 vendas em 30 dias)
+2. Bridgly | https://bridgly.app/ | https://trustmrr.com/startup/bridgly | $1,035 (15 de 30 dias; maior dia 34%) | Stripe | Blog, Content, SEO, LinkedIn, Reddit, X, Cold email, E-mail, Hacker News, Product Hunt (TrustMRR) | 2026-12-05 | 16/25 (3/4/4/3/2) | não (APIs de dados de LinkedIn, X, Instagram e TikTok; risco legal e de bloqueio pelas plataformas)
+
+Atualização dos anteriores: LEELO $4,651 (**29 de 30 dias**), posts.design $4,255, Mirage $3,830 (16 de 30 dias), Pokey $2,498 (27 de 30 dias), Lowdeo $1,747 (MRR $1,421), ByeCut $1,146 (MRR $1,146).
+
 ## 2026-12-04
 
 Filtro: 25 lidos, 1 stealth eliminado. 1 novo dentro de US$ 1 mil a 20 mil, que **não é steal-ready**. **Nenhum vencedor novo forte.**
