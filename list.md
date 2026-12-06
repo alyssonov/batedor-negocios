@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-06
+
+Filtro: 25 lidos, 1 stealth eliminado. 1 novo dentro de US$ 1 mil a 20 mil, que **não passa no Teste final**. **Nenhum vencedor novo.**
+
+1. Bemoa Home | https://bemoahome.com/ | https://trustmrr.com/startup/bemoa-home | $6,583 (5 de 30 dias; **$3,669 em 27/11 = 56%**) | Shopify | vazio | 2026-12-06 | 6/25 (pagamentos 1, crescimento 2, encaixe 1, demanda 1, vender só 1) | não (loja de sofás físicos de €339 a €1,790; dia de sorte de Black Friday; produto físico, fora do seu perfil)
+
+Mais próximos entre os novos (abaixo de US$ 1 mil): PeakPad ($515, **20 de 30 dias**; app para o notch do MacBook a US$ 4, mais um app de desktop de pagamento único), Tiny Shops ($349, 13 de 30 dias; lojas dentro do Telegram) e HARRY THE BLAZE ($358, 27 de 30 dias).
+Atualização dos anteriores: LEELO $4,973 (**29 de 30 dias**), Mirage $4,630 (17 de 30 dias), posts.design $4,255, Pokey $2,513 (26 de 30 dias), ByeCut $1,192 (MRR $1,192, 39 assinaturas), Lowdeo $1,747 (MRR $1,419).
+
 ## 2026-12-05
 
 Filtro: 25 lidos, 1 stealth eliminado. 2 novos dentro de US$ 1 mil a 20 mil, **nenhum steal-ready**.
