@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-07 (Semanal)
+
+Filtro: 25 lidos, 1 stealth eliminado. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- LumoSIM: $907, com pagamento em 13 de 30 dias. eSIM de viagem para mais de 190 países.
+- PeakPad: $521, com pagamento em **21 de 30 dias**. App para o notch do MacBook a US$ 4.
+- HARRY THE BLAZE: $358, com pagamento em 27 de 30 dias. Preparação para entrevistas de emprego de estudantes de engenharia na Índia, a ₹299, via Razorpay.
+
+Atualização dos anteriores: LEELO $5,071 (28 de 30 dias, MRR $436), Mirage $4,630, posts.design $4,368, Pokey $2,535 (27 de 30 dias), Lowdeo $1,747 (MRR $1,419), Detent $1,292, Bridgly $1,055. Bemoa Home subiu para $8,086, mas segue concentrada em poucos dias (6 de 30).
+
 ## 2026-12-06
 
 Filtro: 25 lidos, 1 stealth eliminado. 1 novo dentro de US$ 1 mil a 20 mil, que **não passa no Teste final**. **Nenhum vencedor novo.**

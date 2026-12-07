@@ -1,21 +1,32 @@
-# Bom dia! Resumo de 2026-12-06 (Diária)
+# Bom dia! Resumo de 2026-12-07 (Semanal)
 
-**Nenhum vencedor novo hoje.** O único novo do filtro (Bemoa Home) é uma loja de sofás com venda concentrada na Black Friday.
+**Nenhum vencedor novo nesta semana.** Todos os negócios dentro do filtro já estavam no `list.md`.
 
-## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram.
-2. **Bemoa Home** mostra $6,583, mas são sofás físicos (de €339 a €1,790) e $3,669 caíram num dia só (27/11, Black Friday). Está fora do seu perfil e é dia de sorte.
-3. Os vencedores anteriores seguem firmes: **LEELO** com $4,973 (29 de 30 dias), **Mirage** com $4,630, **Pokey** com $2,513 e **ByeCut** com MRR de $1,192.
+## A semana em 3 linhas
+1. Li os 25 negócios do TrustMRR, e todos abriram. Nenhum novo dentro de US$ 1 mil a 20 mil.
+2. **LEELO** (voz por IA) virou o vencedor mais estável do momento: $5,071 em 30 dias, com pagamento em 28 de 30 dias. **Pokey** segura bem ($2,535, 27 de 30 dias).
+3. Depois de 5 semanas, o padrão mais forte segue sendo **app de desktop de pagamento único, feito por fundador sem audiência** (lumabar, Pokey, Nagomi, TapNoise, PeakPad), e, em receita recorrente, **ferramentas de vídeo e voz com IA** (Scalereach, Lowdeo, ByeCut, LEELO).
+
+## Ranking dos vencedores ativos (pelos dados mais recentes)
+
+| # | Negócio | Receita em 30 dias | Dias com pagamento | Observação |
+|---|---|---|---|---|
+| 1 | **lumabar** | $17,525 (dado de 22/11) | 29 de 30 | Dock para Windows, sem audiência. **Plano pronto.** |
+| 2 | **Scalereach** | $15,233 (dado de 22/11) | 29 de 30 | Cortes de vídeo com IA, MRR $6,621 |
+| 3 | **Woday** | $16,926 (dado de 01/12) | 30 de 30 | Planner para Mac, **com audiência** |
+| 4 | **LEELO** | $5,071 | 28 de 30 | Voz por IA |
+| 5 | **Pokey** | $2,535 | 27 de 30 | Cursor de apresentação, US$ 4.99 |
+| 6 | **Antwork** | $2,144 (dado de 02/12) | 19 de 30 | Agendador por MCP, MRR $617 |
 
 ## Os 3 mais próximos (novos)
-1. **Bemoa Home:** $6,583 em 30 dias, pagamento em 5 de 30 dias. Loja de sofás modulares na Europa (Shopify).
-   - **WHY THIS COULD FAIL:** é um produto físico de alto valor, 56% veio num dia só (Black Friday) e não combina com "só programação".
-2. **PeakPad:** $515 em 30 dias, pagamento em 20 de 30 dias. Transforma o notch do MacBook em 29 ferramentas (clipboard, notas, timers), por US$ 4 em pagamento único.
-   - **WHY THIS COULD FAIL:** está abaixo do piso e o preço é baixíssimo. Mais um app de desktop de pagamento único, o mesmo padrão do lumabar, do Pokey e do Woday.
-3. **Tiny Shops:** $349 em 30 dias, pagamento em 13 de 30 dias, MRR de $333. Lojas para pequenos comerciantes dentro do Telegram.
-   - **WHY THIS COULD FAIL:** está abaixo do piso e depende das regras do Telegram.
+1. **LumoSIM:** $907 em 30 dias, pagamento em 13 de 30 dias. eSIM de viagem.
+   - **WHY THIS COULD FAIL:** está abaixo do piso, o mercado tem gigantes (Airalo, Holafly) e a margem de revenda é baixa.
+2. **PeakPad:** $521 em 30 dias, pagamento em 21 de 30 dias. Transforma o notch do MacBook em 29 ferramentas, por US$ 4.
+   - **WHY THIS COULD FAIL:** está abaixo do piso e o preço é baixíssimo.
+3. **HARRY THE BLAZE:** $358 em 30 dias, pagamento em 27 de 30 dias. Preparação para entrevistas de estudantes de engenharia na Índia.
+   - **WHY THIS COULD FAIL:** a receita é pequena e o mercado é local (Índia).
 
 ## Esperando sua resposta
-- **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **Antwork** ou o **LEELO**.
+- **Decisão (está na hora):** depois de 5 semanas de dados, o lumabar tem o plano pronto em `plans/lumabar-plano.md`. Diga **"começa a fase 0"**, ou peça um plano para o **LEELO** ou o **Antwork**.
 - Você topa nichos de trading (Chart Scanner AI)?
 - O `.claude/settings.json` com a liberação do push ainda não foi atualizado.
