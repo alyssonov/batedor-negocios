@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-08
+
+Filtro: 25 lidos, 1 stealth eliminado. 3 vencedores novos dentro de US$ 1 mil a 20 mil.
+
+1. Naviboss | https://naviboss.app/ (o site não está no perfil do TrustMRR; encontrado em naviboss.app) | https://trustmrr.com/startup/naviboss | $9,527 (**30 de 30 dias**; maior dia 13%) | Dodo Payments | vazio (TrustMRR) | 2026-12-08 | 22/25 (pagamentos 5, crescimento 5, encaixe 5, demanda 4, vender só 3) | **steal-ready** (planejador de viagens marítimas para oficiais de navio; nicho sem graça, B2B, fundador com 0 seguidores)
+2. Nordpolgruß | https://nordpolgruss.de/ | https://trustmrr.com/startup/nordpolgruss | $8,002 (16 de 30 dias; maior dia 14%) | Stripe | Meta Ads, Facebook, TikTok, Instagram (TrustMRR) | 2026-12-08 | 17/25 (3/5/4/3/2) | não (vídeo e ligação personalizados do Papai Noel por IA, €19,90; muito sazonal e dependente de Meta Ads)
+3. LISTMINER | https://listminer.com/ | https://trustmrr.com/startup/listminer | $13,142 (16 de 30 dias; $2,897 em 02/12) | Stripe | vazio | 2026-12-08 | 10/25 (3/3/2/1/1) | não (venda de listas de pessoas e API de enriquecimento: risco de privacidade; MRR de $1,000 em **1 assinatura**, ou seja, um cliente)
+
+Atualização dos anteriores: Bemoa Home $12,443 (7 de 30 dias), Mirage $4,630, posts.design $4,382, Pokey $2,580 (28 de 30 dias), Lowdeo $1,747, Detent $1,594, Bridgly $1,180 (18 de 30 dias).
+
 ## 2026-12-07 (Semanal)
 
 Filtro: 25 lidos, 1 stealth eliminado. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.

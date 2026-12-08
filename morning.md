@@ -1,32 +1,26 @@
-# Bom dia! Resumo de 2026-12-07 (Semanal)
+# Bom dia! Resumo de 2026-12-08 (Diária)
 
-**Nenhum vencedor novo nesta semana.** Todos os negócios dentro do filtro já estavam no `list.md`.
+## O dia em 3 linhas
+1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **3 vencedores novos** no filtro, e um é steal-ready.
+2. **Naviboss** (22/25): planejador de viagens marítimas para oficiais de navio, com pagamento em **30 de 30 dias**, 117 assinaturas e o fundador com 0 seguidores. É o "nicho sem graça" de manual. A ficha está em `sheets/naviboss-2026-12-08.md`.
+3. **Nordpolgruß** (Papai Noel por IA, €19,90) e **LISTMINER** (listas de pessoas) entraram no filtro mas não passaram: um é sazonal e depende de anúncio, o outro tem risco de privacidade e um único cliente.
 
-## A semana em 3 linhas
-1. Li os 25 negócios do TrustMRR, e todos abriram. Nenhum novo dentro de US$ 1 mil a 20 mil.
-2. **LEELO** (voz por IA) virou o vencedor mais estável do momento: $5,071 em 30 dias, com pagamento em 28 de 30 dias. **Pokey** segura bem ($2,535, 27 de 30 dias).
-3. Depois de 5 semanas, o padrão mais forte segue sendo **app de desktop de pagamento único, feito por fundador sem audiência** (lumabar, Pokey, Nagomi, TapNoise, PeakPad), e, em receita recorrente, **ferramentas de vídeo e voz com IA** (Scalereach, Lowdeo, ByeCut, LEELO).
+## Vencedores novos
+1. **Naviboss** com 22/25, **$9,527** em 30 dias (Dodo Payments) e pagamento em **30 de 30 dias**. MRR de $772 em 117 assinaturas, a partir de US$ 12 por mês.
+   - **WHY THIS COULD FAIL:** erro de rota tem consequência grave, exige dados e conhecimento do setor marítimo, o nicho é pequeno, o salto pode ser de vitalícios de lançamento e a venda para frotas é lenta.
+2. **Nordpolgruß** com 17/25, **$8,002** em 30 dias (Stripe) e pagamento em 16 de 30 dias. Vídeo e ligação personalizados do Papai Noel por IA, na Alemanha.
+   - **WHY THIS COULD FAIL:** só vende de novembro a dezembro, depende de Meta Ads pago e trabalha com dados de crianças.
+3. **LISTMINER** com 10/25, **$13,142** em 30 dias (Stripe) e pagamento em 16 de 30 dias. Vende listas de pessoas e API de enriquecimento.
+   - **WHY THIS COULD FAIL:** risco de privacidade (venda de dados pessoais) e MRR de $1,000 vindo de **1 assinatura**, ou seja, um cliente.
 
-## Ranking dos vencedores ativos (pelos dados mais recentes)
-
-| # | Negócio | Receita em 30 dias | Dias com pagamento | Observação |
-|---|---|---|---|---|
-| 1 | **lumabar** | $17,525 (dado de 22/11) | 29 de 30 | Dock para Windows, sem audiência. **Plano pronto.** |
-| 2 | **Scalereach** | $15,233 (dado de 22/11) | 29 de 30 | Cortes de vídeo com IA, MRR $6,621 |
-| 3 | **Woday** | $16,926 (dado de 01/12) | 30 de 30 | Planner para Mac, **com audiência** |
-| 4 | **LEELO** | $5,071 | 28 de 30 | Voz por IA |
-| 5 | **Pokey** | $2,535 | 27 de 30 | Cursor de apresentação, US$ 4.99 |
-| 6 | **Antwork** | $2,144 (dado de 02/12) | 19 de 30 | Agendador por MCP, MRR $617 |
-
-## Os 3 mais próximos (novos)
-1. **LumoSIM:** $907 em 30 dias, pagamento em 13 de 30 dias. eSIM de viagem.
-   - **WHY THIS COULD FAIL:** está abaixo do piso, o mercado tem gigantes (Airalo, Holafly) e a margem de revenda é baixa.
-2. **PeakPad:** $521 em 30 dias, pagamento em 21 de 30 dias. Transforma o notch do MacBook em 29 ferramentas, por US$ 4.
-   - **WHY THIS COULD FAIL:** está abaixo do piso e o preço é baixíssimo.
-3. **HARRY THE BLAZE:** $358 em 30 dias, pagamento em 27 de 30 dias. Preparação para entrevistas de estudantes de engenharia na Índia.
-   - **WHY THIS COULD FAIL:** a receita é pequena e o mercado é local (Índia).
+## A ficha em 5 linhas (`sheets/naviboss-2026-12-08.md`)
+1. **Demanda:** "antes eram duas horas com publicações e arquivos velhos para ter a distância e os primeiros waypoints; agora são dois portos e alguns segundos" (site).
+2. **Oferta:** grátis com 1 exportação por mês, US$ 12 por mês, US$ 97 por ano com app de desktop e vitalício de US$ 497, pago via Dodo Payments e GCash.
+3. **Canais:** vazio no TrustMRR. Parceiros que recomendam o produto e comunidades de marítimos (filipinos, pelo pagamento em pesos).
+4. **Meu ângulo:** navegação fluvial e de cabotagem, licenças para escolas de formação marítima e um planejador para iates e veleiros de lazer.
+5. **Versão Brasil:** Amazônia, cabotagem e apoio offshore, com a *sugestão* de R$ 49 por mês, via Pix e boleto. Não pesquisei a demanda BR.
 
 ## Esperando sua resposta
-- **Decisão (está na hora):** depois de 5 semanas de dados, o lumabar tem o plano pronto em `plans/lumabar-plano.md`. Diga **"começa a fase 0"**, ou peça um plano para o **LEELO** ou o **Antwork**.
+- **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **Naviboss**, o **LEELO** ou o **Antwork**.
 - Você topa nichos de trading (Chart Scanner AI)?
 - O `.claude/settings.json` com a liberação do push ainda não foi atualizado.
