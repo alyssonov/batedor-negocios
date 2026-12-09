@@ -2,6 +2,14 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-09
+
+Filtro: 25 lidos, 2 stealth eliminados. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
+
+1. Posi | https://apps.apple.com/us/app/posi-aesthetic-photo-poses/id6826799689 | https://trustmrr.com/startup/posi | $1,161 (28 de 30 dias; maior dia 11%) | RevenueCat | vazio (TrustMRR) | 2026-12-09 | 20/25 (pagamentos 5, crescimento 4, encaixe 4, demanda 4, vender só 3) | **steal-ready** (guia de poses de foto para iPhone; 144 assinaturas a US$ 4,99 por mês ou US$ 19,99 por ano)
+
+Atualização dos anteriores: Naviboss $9,881 (**30 de 30 dias**, MRR $786, 119 assinaturas), Nordpolgruß $8,724, posts.design $4,531, Mirage $4,630, Pokey $2,585 (27 de 30 dias), Lowdeo $1,754 (MRR $1,431). LISTMINER subiu para $13,893, mas segue com MRR de um único cliente.
+
 ## 2026-12-08
 
 Filtro: 25 lidos, 1 stealth eliminado. 3 vencedores novos dentro de US$ 1 mil a 20 mil.
