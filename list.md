@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-10
+
+Filtro: 25 lidos, 3 stealth eliminados (um deles, unnamed-company-65, com $7,894 em 30 dias e MRR de $7,945 em 105 assinaturas, mas anônimo). **Nenhum vencedor novo.**
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- PicturaLabs: $717, com pagamento em 9 de 30 dias. Arte por IA a partir de fotos e esboços, com impressão para parede, de US$ 9 a 35 por mês.
+- Sleevewise: $257, com pagamento em 7 de 30 dias. App para colecionadores de discos de vinil, com escaneamento, nota de conservação e preço do Discogs.
+- AGENTPLANNERS: $86.90, com pagamento em 3 de 30 dias.
+
+Atualização dos anteriores: Nordpolgruß $9,244 (18 de 30 dias), Mirage $5,090 (18 de 30 dias), Pokey $2,621 (27 de 30 dias), Bridgly $1,285 (19 de 30 dias). Naviboss, Posi, LEELO e Lowdeo não apareceram no top 25 hoje.
+
 ## 2026-12-09
 
 Filtro: 25 lidos, 2 stealth eliminados. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
