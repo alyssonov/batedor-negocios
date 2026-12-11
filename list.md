@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-11
+
+Filtro: 25 lidos, 3 stealth eliminados (um deles, private-venture-127, com $24,123 em 30 dias e pagamento em 30 de 30 dias, mas anônimo). 1 novo dentro de US$ 1 mil a 20 mil, que **não passa no Teste final**. **Nenhum vencedor novo.**
+
+1. AuraClaw | https://auraclaw.com/ | https://trustmrr.com/startup/auraclaw | $10,000 (**1 de 30 dias: $10,000 em 04/12 = 100%**) | Stripe | vazio | 2026-12-11 | 5/25 (1/1/1/1/1) | não (um pagamento único de US$ 10 mil, provavelmente um serviço ou cliente só; descrição de uma linha, "Openclaw Made VERY Easy", sem preço público)
+
+Mais próximos entre os novos (abaixo de US$ 1 mil): PicturaLabs ($717, 9 de 30 dias), Slane ($627, 9 de 30 dias; limpeza e manutenção de Mac a US$ 15 ou US$ 49 vitalício, mais um app de desktop de pagamento único, mas o fundador tem 5.264 seguidores no X) e Sleevewise ($257).
+Atualização dos anteriores: LISTMINER $15,990 (ainda 1 cliente no MRR), Nordpolgruß $9,369 (19 de 30 dias), Mirage $5,090, Pokey $2,641 (27 de 30 dias).
+
 ## 2026-12-10
 
 Filtro: 25 lidos, 3 stealth eliminados (um deles, unnamed-company-65, com $7,894 em 30 dias e MRR de $7,945 em 105 assinaturas, mas anônimo). **Nenhum vencedor novo.**

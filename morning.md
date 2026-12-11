@@ -1,19 +1,19 @@
-# Bom dia! Resumo de 2026-12-10 (Diária)
+# Bom dia! Resumo de 2026-12-11 (Diária)
 
-**Nenhum vencedor novo hoje.** Os novos que estavam perto ou são stealth ou ficaram abaixo de US$ 1 mil.
+**Nenhum vencedor novo hoje.** O único novo do filtro (AuraClaw) é um único pagamento de US$ 10 mil.
 
 ## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Eram 3 stealth, um deles com MRR de $7,945, mas anônimo e impossível de copiar.
-2. **Mirage** passou de $5 mil ($5,090, 18 de 30 dias), e **Nordpolgruß** subiu para $9,244 com o Natal.
-3. Naviboss, Posi, LEELO e Lowdeo saíram do top 25 de crescimento hoje, o que não quer dizer que a receita caiu.
+1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. 3 eram stealth, um deles com $24,123 e pagamento em 30 de 30 dias, mas anônimo.
+2. **AuraClaw** mostra $10,000, mas é **um único pagamento** em 04/12, sem preço público e com uma descrição de uma linha. Clássico um cliente só.
+3. Os anteriores seguem: **Nordpolgruß** com $9,369 (Natal), **Mirage** com $5,090 e **Pokey** com $2,641 (27 de 30 dias).
 
 ## Os 3 mais próximos (novos)
-1. **PicturaLabs:** $717 em 30 dias, pagamento em 9 de 30 dias. Transforma fotos e esboços em arte por IA e vende a impressão para parede.
-   - **WHY THIS COULD FAIL:** está abaixo do piso e depende de impressão física e frete.
-2. **Sleevewise:** $257 em 30 dias, pagamento em 7 de 30 dias. App para colecionadores de vinil, com escaneamento, nota de conservação e preço do Discogs.
-   - **WHY THIS COULD FAIL:** a receita é pequena, o nicho também e depende dos dados do Discogs.
-3. **AGENTPLANNERS:** $86.90 em 30 dias, pagamento em 3 de 30 dias.
-   - **WHY THIS COULD FAIL:** a receita é mínima.
+1. **AuraClaw:** $10,000 em 30 dias, pagamento em 1 de 30 dias.
+   - **WHY THIS COULD FAIL:** é um pagamento só, de um cliente só, e não dá para saber o que vende nem por quanto.
+2. **PicturaLabs:** $717 em 30 dias, pagamento em 9 de 30 dias. Arte por IA com impressão para parede.
+   - **WHY THIS COULD FAIL:** está abaixo do piso e depende de impressão física.
+3. **Slane:** $627 em 30 dias, pagamento em 9 de 30 dias. App de limpeza e manutenção de Mac, a US$ 15 ou US$ 49 vitalício.
+   - **WHY THIS COULD FAIL:** está abaixo do piso, o fundador tem 5,2 mil seguidores no X e há concorrentes fortes (CleanMyMac).
 
 ## Esperando sua resposta
 - **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **Naviboss**, o **LEELO** ou o **Antwork**.
