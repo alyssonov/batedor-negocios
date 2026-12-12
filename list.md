@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-12
+
+Filtro: 25 lidos, 2 stealth eliminados. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
+
+1. CozyMac | https://cozymac.app/ | https://trustmrr.com/startup/cozymac | $8,082 (28 de 30 dias; maior dia 26%, $2,128 em 16/11) | Stripe | Instagram, TikTok (TrustMRR); depoimentos no site | 2026-12-12 | 19/25 (pagamentos 5, crescimento 3, encaixe 5, demanda 4, vender só 2) | **steal-ready** (neve, chuva e clima animados na área de trabalho do Mac e do Windows, US$ 9,99 em pagamento único; **muito sazonal**, temporada de inverno e Natal)
+
+Mais próximos entre os novos (abaixo de US$ 1 mil): santaswhisper ($850, 23 de 30 dias; mais um produto de Natal), Windshield HUD ($525, 15 de 30 dias, MRR $71 em 27 assinaturas) e PicturaLabs ($717).
+Atualização dos anteriores: LISTMINER $16,500 (ainda 1 cliente no MRR), Nordpolgruß $10,595 (20 de 30 dias), Mirage $5,090. Um stealth (private-venture-127) chegou a $26,245 com pagamento em 30 de 30 dias, mas segue anônimo.
+
 ## 2026-12-11
 
 Filtro: 25 lidos, 3 stealth eliminados (um deles, private-venture-127, com $24,123 em 30 dias e pagamento em 30 de 30 dias, mas anônimo). 1 novo dentro de US$ 1 mil a 20 mil, que **não passa no Teste final**. **Nenhum vencedor novo.**
