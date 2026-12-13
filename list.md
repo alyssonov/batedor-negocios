@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-13
+
+Filtro: 25 lidos, 3 stealth eliminados. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
+
+1. dustyPad | https://dustypad.com/ | https://trustmrr.com/startup/dusty-pad | $3,964 (**30 de 30 dias**; maior dia 8%) | Stripe | Instagram, SEO (TrustMRR) | 2026-12-13 | 22/25 (pagamentos 5, crescimento 5, encaixe 5, demanda 4, vender só 3) | **steal-ready** (transforma o iPad velho num "Stream Deck" para o Mac; grátis com Pro a US$ 5 em pagamento único; **fundador brasileiro**, 121 seguidores)
+
+Mais próximos entre os novos (abaixo de US$ 1 mil): Slane ($958, 11 de 30 dias), santaswhisper ($921, 24 de 30 dias; produto de Natal) e Windshield HUD ($534, 16 de 30 dias, MRR $78).
+Atualização dos anteriores: LISTMINER $17,747 (1 cliente no MRR), Nordpolgruß $11,104 (21 de 30 dias), CozyMac $8,092 (28 de 30 dias), Mirage $5,090, WinkLingo $1,195.
+
 ## 2026-12-12
 
 Filtro: 25 lidos, 2 stealth eliminados. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
