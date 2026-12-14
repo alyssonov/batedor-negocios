@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-14 (Semanal)
+
+Filtro: 25 lidos, 2 stealth eliminados. 1 novo dentro de US$ 1 mil a 20 mil, **não steal-ready** e com site que **did not open**.
+
+1. nordiva.ai | https://nordiva.ai/quick (**did not open**: o servidor não respondeu em 14/12) | https://trustmrr.com/startup/cleartone-research-lab-inc | $2,881 (22 de 30 dias; maior dia 20%) | Stripe | TikTok, Boca a boca (TrustMRR) | 2026-12-14 | 15/25 (pagamentos 4, crescimento 5, encaixe 2, demanda 2, vender só 2) | não (IA que dá nota de aparência e compara "quem é mais bonito" para a Geração Z; risco de autoimagem e de usuários menores de idade; canal TikTok)
+
+Mais próximos entre os novos (abaixo de US$ 1 mil): Slane ($988, 12 de 30 dias), santaswhisper ($988, 25 de 30 dias; Natal) e Windshield HUD ($564, 17 de 30 dias, MRR $77 em 30 assinaturas).
+Atualização dos anteriores: Nordpolgruß $11,972 (22 de 30 dias), CozyMac $8,435 (29 de 30 dias), Mirage $5,090, dustyPad $4,319 (**30 de 30 dias**), Pokey $2,697 (**30 de 30 dias**).
+
 ## 2026-12-13
 
 Filtro: 25 lidos, 3 stealth eliminados. 1 vencedor novo dentro de US$ 1 mil a 20 mil.
