@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-15
+
+Filtro: 25 lidos, 4 stealth eliminados. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
+
+1. Slane | https://slane.app/ | https://trustmrr.com/startup/slane | $1,131 (13 de 30 dias; maior dia 15%) | Stripe | SEO, Newsletter, Content, Blog, X (TrustMRR) | 2026-12-15 | 19/25 (pagamentos 3, crescimento 5, encaixe 5, demanda 4, vender só 2) | **steal-ready** (limpeza, velocidade e segurança do Mac num app só, US$ 15 ou US$ 49 vitalício; ressalva: o fundador tem 5.428 seguidores no X e o concorrente é o CleanMyMac)
+2. santaswhisper | https://www.santaswhisper.com/ | https://trustmrr.com/startup/santaswhisper | $1,054 (25 de 30 dias; maior dia 11%) | Stripe | vazio | 2026-12-15 | 17/25 (5/3/3/4/2) | não (vídeo personalizado do Papai Noel a US$ 7,99; só vende em dezembro: em dezembro de 2025 fez $1,591)
+
+Atualização dos anteriores: Nordpolgruß $13,156 (23 de 30 dias), CozyMac $8,689 (**30 de 30 dias**), Mirage $5,090, dustyPad $4,486 (30 de 30 dias), nordiva.ai $2,988.
+
 ## 2026-12-14 (Semanal)
 
 Filtro: 25 lidos, 2 stealth eliminados. 1 novo dentro de US$ 1 mil a 20 mil, **não steal-ready** e com site que **did not open**.
