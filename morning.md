@@ -1,24 +1,28 @@
-# Bom dia! Resumo de 2026-12-15 (Diária)
+# Bom dia! Resumo de 2026-12-16 (Diária)
 
 ## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **2 vencedores novos** no filtro, e um deles é steal-ready.
-2. **Slane** (19/25): app de limpeza, velocidade e segurança do Mac, a US$ 15 ou US$ 49 vitalício, acelerando em dezembro. A ficha está em `sheets/slane-2026-12-15.md`. A ressalva é que o fundador tem 5,4 mil seguidores e o concorrente é o CleanMyMac.
-3. **CozyMac** chegou a **30 de 30 dias** ($8,689) e **Nordpolgruß** a $13,156: o Natal segue forte.
+1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **4 novos** no filtro: **2 steal-ready** e 2 que caíram no Teste final (dia de sorte e promoção).
+2. **AgentedSEO** (20/25): plugin de SEO para WordPress com MCP, em que o seu agente de IA faz o SEO e você aprova. Fez **$8,000 em 30 dias**, com pagamento em 20 de 30 dias. A ficha está em `sheets/agentedseo-2026-12-16.md`.
+3. **Klips** (19/25): acha suas jogadas de Valorant nas lives dos adversários, com pagamento em **27 de 30 dias**, MRR de $1,204 em 140 assinaturas e fundador com 14 seguidores.
 
 ## Vencedores novos
-1. **Slane** com 19/25, **$1,131** em 30 dias (Stripe) e pagamento em 13 de 30 dias. 18 ferramentas, tudo vai para a Lixeira e dá para desfazer.
-   - **WHY THIS COULD FAIL:** concorrentes gigantes (CleanMyMac, CCleaner), risco de apagar algo importante, pode depender da audiência do fundador e a base é recente.
-2. **santaswhisper** com 17/25, **$1,054** em 30 dias (Stripe) e pagamento em **25 de 30 dias**. Vídeo personalizado do Papai Noel a US$ 7,99.
-   - **WHY THIS COULD FAIL:** só vende em dezembro (fez $1,591 em dezembro de 2025 e quase nada no resto do ano).
+1. **AgentedSEO** com 20/25, **$8,000** em 30 dias (Dodo Payments) e pagamento em 20 de 30 dias. Licenças vitalícias de US$ 49 a 199 na oferta de lançamento, depois US$ 49 a 149 por ano.
+   - **WHY THIS COULD FAIL:** o salto é de licenças vitalícias de lançamento, Yoast e Rank Math podem copiar, um agente errando no SEO derruba o tráfego do cliente e o fundador já tem outros produtos e base de clientes.
+2. **Klips** com 19/25, **$1,829** em 30 dias (Stripe) e pagamento em **27 de 30 dias**. US$ 12,99 por mês.
+   - **WHY THIS COULD FAIL:** depende das APIs da Twitch e da Riot (que podem mudar ou bloquear), é nicho de um jogo só (Valorant) e os canais são TikTok, influenciadores e Discord, que exigem conteúdo.
+3. **Cure My Swing** com 9/25, **$5,980** em 30 dias, mas pagamento em só 2 de 30 dias. Planos de treino de golfe.
+   - **WHY THIS COULD FAIL:** neste mês foram 2 pagamentos grandes de uma promoção. Historicamente fatura cerca de US$ 2,3 mil por mês, mas é conteúdo de golfe, fora do seu perfil.
+4. **Premierdelaclasse.lol** com 5/25, **$7,809** em 30 dias, mas 99% em 1 dia. É um ranking em que você paga para subir.
+   - **WHY THIS COULD FAIL:** um único pagador de $7,750 e um modelo de brincadeira, sem recorrência.
 
-## A ficha em 5 linhas (`sheets/slane-2026-12-15.md`)
-1. **Demanda:** "Macs fill up with System Data… fixing that means juggling 4–5 separate apps or paying a subscription" (TrustMRR).
-2. **Oferta:** teste grátis de 7 dias, Solo US$ 15 (2 Macs) ou Lifetime US$ 49 (5 Macs), pagamento único via Stripe.
-3. **Canais:** SEO, Newsletter, Content, Blog e X (TrustMRR).
-4. **Meu ângulo:** limpeza para devs (node_modules, Xcode, Docker), versão Windows transparente e SEO programático por problema.
-5. **Versão Brasil:** Windows em português para notebooks com pouco espaço, com Pix e a *sugestão* de R$ 49 a 129. Não pesquisei a demanda BR.
+## A ficha em 5 linhas (`sheets/agentedseo-2026-12-16.md`)
+1. **Demanda:** cortar o trabalho manual de meta, schema, redirects e alt text "sem entregar a senha de admin para um agente de IA" (TrustMRR).
+2. **Oferta:** vitalício a US$ 49, 129 ou 199 (Early Adopter, até 15/12), depois US$ 49, 99 ou 149 por ano, com sandbox de 24 horas e reembolso em 15 dias.
+3. **Canais:** SEO, Facebook, X e Blog (TrustMRR), e venda cruzada com outros plugins da empresa.
+4. **Meu ângulo:** SEO de produtos para WooCommerce e Shopify, versão grátis no diretório do WordPress e MCP de SEO para Webflow, Ghost, Next.js e Astro.
+5. **Versão Brasil:** agências de SEO brasileiras e schema de negócio local, com Pix e a *sugestão* de R$ 197 por ano. Não pesquisei a demanda BR.
 
 ## Esperando sua resposta
-- **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **dustyPad**, o **Naviboss**, o **LEELO** ou o **Antwork**.
+- **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **AgentedSEO**, o **dustyPad**, o **Naviboss** ou o **Antwork**.
 - Você topa nichos de trading (Chart Scanner AI) e de "nota de aparência" (nordiva.ai)?
 - O `.claude/settings.json` com a liberação do push ainda não foi atualizado.

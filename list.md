@@ -2,6 +2,17 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-16
+
+Filtro: 25 lidos, 2 stealth eliminados. 4 novos dentro de US$ 1 mil a 20 mil: 2 steal-ready e 2 que não passam no Teste final.
+
+1. AgentedSEO | https://agentedseo.com/ | https://trustmrr.com/startup/agentedseo | $8,000 (20 de 30 dias; maior dia 15%) | Dodo Payments | SEO, Facebook, X, Blog (TrustMRR) | 2026-12-16 | 20/25 (pagamentos 4, crescimento 4, encaixe 5, demanda 4, vender só 3) | **steal-ready** (plugin de SEO para WordPress com servidor MCP, para agentes de IA; ressalva: receita puxada por licenças vitalícias de lançamento, e o fundador tem 1.729 seguidores)
+2. Klips | https://klips.live/ | https://trustmrr.com/startup/klips | $1,829 (27 de 30 dias; maior dia 12%) | Stripe | Instagram, YouTube, TikTok, SEO, Discord, Influenciadores, Afiliados (TrustMRR) | 2026-12-16 | 19/25 (5/4/4/4/2) | **steal-ready** (acha suas jogadas de Valorant nas lives de Twitch dos adversários; MRR de $1,204 em 140 assinaturas a US$ 12,99 por mês; fundador com 14 seguidores)
+3. Cure My Swing | https://shop.curemyswing.com/ | https://trustmrr.com/startup/cure-my-swing | $5,980 (2 de 30 dias; $3,700 em 20/11) | Stripe | vazio | 2026-12-16 | 9/25 | não (planos de treino de golfe; neste mês foram 2 pagamentos grandes de uma promoção, mas o histórico é estável, de cerca de US$ 2,3 mil por mês)
+4. Premierdelaclasse.lol | https://premierdelaclasse.lol/ | https://trustmrr.com/startup/premierdelaclasse | $7,809 (5 de 30 dias; **$7,750 em 14/12 = 99%**) | Stripe | vazio | 2026-12-16 | 5/25 | não (ranking em que você paga para subir de posição; dia de sorte, um pagador só)
+
+Atualização dos anteriores: Nordpolgruß $14,097 (24 de 30 dias), Mirage $5,090, dustyPad $4,672 (**30 de 30 dias**), nordiva.ai $2,988, Slane $1,191 (14 de 30 dias).
+
 ## 2026-12-15
 
 Filtro: 25 lidos, 4 stealth eliminados. 2 vencedores novos dentro de US$ 1 mil a 20 mil.
