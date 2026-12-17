@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-17
+
+Filtro: 25 lidos, 1 stealth eliminado. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- Windshield HUD: $666, com pagamento em 20 de 30 dias e MRR de $92 em 37 assinaturas. Transforma o iPhone num projetor de velocidade e navegação no para-brisa, a US$ 2,99 ou US$ 14,99, ou US$ 19,99 vitalício.
+- TopoSki: $405, com pagamento em 15 de 30 dias. App de esqui com pistas, balizas e medalhas por estação.
+- OpenClaw Launcher: $391, com pagamento em 1 de 30 dias.
+
+Atualização dos anteriores: Nordpolgruß $14,364 (25 de 30 dias), **Klips subiu para MRR de $1,748 em 205 assinaturas** (27 de 30 dias), Mirage $5,070, nordiva.ai $3,059, Slane $1,251 (15 de 30 dias).
+
 ## 2026-12-16
 
 Filtro: 25 lidos, 2 stealth eliminados. 4 novos dentro de US$ 1 mil a 20 mil: 2 steal-ready e 2 que não passam no Teste final.
