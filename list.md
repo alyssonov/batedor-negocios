@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-18
+
+Filtro: 25 lidos, 2 stealth eliminados. 2 novos dentro de US$ 1 mil a 20 mil: 1 steal-ready e 1 que não passa no Teste final.
+
+1. AiWings | https://aiwings.io/ | https://trustmrr.com/startup/aiwings | $1,157 (**30 de 30 dias**; maior dia 10%) | Creem + Stripe | Content, Facebook, Instagram, TikTok (TrustMRR) | 2026-12-18 | 21/25 (pagamentos 5, crescimento 5, encaixe 5, demanda 4, vender só 2) | **steal-ready** (uma API e um servidor MCP para gerar imagem e vídeo com vários modelos de IA; MRR de $410 em 33 assinaturas; o fundador tem 1.752 seguidores)
+2. Luce | https://www.agency.luce.sh/ | https://trustmrr.com/startup/luce | $18,696 (**1 de 30 dias: $18,696 em 17/12 = 100%**) | Stripe | vazio | 2026-12-18 | 5/25 | não (agência de SEO, GEO e Reddit para startups; um pagamento único de um cliente; o fundador tem 6.572 seguidores; serviço, não software)
+
+Atualização dos anteriores: Bemoa Home $15,084, Nordpolgruß $15,017 (25 de 30 dias), Mirage $5,090, nordiva.ai $4,307 (27 de 30 dias), Slane $1,296 (16 de 30 dias).
+
 ## 2026-12-17
 
 Filtro: 25 lidos, 1 stealth eliminado. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
