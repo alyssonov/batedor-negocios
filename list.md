@@ -2,6 +2,14 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-19
+
+Filtro: 25 lidos, 3 stealth eliminados (um deles, startup-b68db611c86a, com $35,201 em 30 dias e MRR de $17,072 em 1.345 assinaturas, acima do teto e anônimo). 1 vencedor novo dentro de US$ 1 mil a 20 mil.
+
+1. TidyShelf | https://tidyshelf.app/ | https://trustmrr.com/startup/tidyshelf | $1,138 (21 de 30 dias; maior dia 13%) | Dodo Payments | vazio (TrustMRR); o site oferece reembolso total a quem postar sobre o app no Reddit ou no X e chegar a 2.000 visualizações | 2026-12-19 | 20/25 (pagamentos 4, crescimento 3, encaixe 5, demanda 4, vender só 4) | **steal-ready** (busca de arquivos no Mac descrevendo em palavras, OCR de prints e PDFs, duplicados e limpeza; US$ 19 no Natal, depois US$ 38, em pagamento único; fundador com 37 seguidores)
+
+Atualização dos anteriores: Nordpolgruß $15,752 (26 de 30 dias), Mirage $5,090, nordiva.ai $4,758 (28 de 30 dias), Slane $1,341 (17 de 30 dias).
+
 ## 2026-12-18
 
 Filtro: 25 lidos, 2 stealth eliminados. 2 novos dentro de US$ 1 mil a 20 mil: 1 steal-ready e 1 que não passa no Teste final.
