@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-20
+
+Filtro: 25 lidos, 4 stealth eliminados (um deles, hidden-business-103, com $21,907 e pagamento em 30 de 30 dias; outro, stealth-company-124, com $6,625 e MRR de $1,407 em 254 assinaturas; ambos anônimos). 1 novo dentro de US$ 1 mil a 20 mil, que **não passa no Teste final**. **Nenhum vencedor novo.**
+
+1. securenow.ai | https://securenow.ai/ | https://trustmrr.com/startup/securenow-ai | $1,689 (2 de 30 dias; **$1,676 em 20/11 = 99%**) | Stripe | vazio | 2026-12-20 | 6/25 | não (proteção contra bots e abuso para SaaS, US$ 99 por app por mês mais serviços sob orçamento; um pagamento grande, provavelmente serviço)
+
+Mais próximos entre os novos: hiFlatmate ($42,953, acima do teto; busca de colegas de apartamento na Índia, com 16 de 30 dias e 37% num só dia), ThinkUI ($719, 20 de 30 dias, MRR $367 em 47 assinaturas; dá telas, componentes e ícones de referência para agentes de IA via MCP) e TopoSki ($555, 17 de 30 dias).
+Atualização dos anteriores: Nordpolgruß $16,505 (27 de 30 dias), nordiva.ai $4,949 (28 de 30 dias), DevOps Daily $4,628, Slane $1,435 (18 de 30 dias).
+
 ## 2026-12-19
 
 Filtro: 25 lidos, 3 stealth eliminados (um deles, startup-b68db611c86a, com $35,201 em 30 dias e MRR de $17,072 em 1.345 assinaturas, acima do teto e anônimo). 1 vencedor novo dentro de US$ 1 mil a 20 mil.
