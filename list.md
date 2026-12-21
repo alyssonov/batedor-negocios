@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-21 (Semanal)
+
+Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos:
+- ThinkUI: $727, com pagamento em 21 de 30 dias e MRR de $381 em 48 assinaturas. MCP com telas e componentes de referência para agentes de IA.
+- hiFlatmate: $44,613, acima do teto. Colegas de apartamento na Índia.
+- TopoSki: $555, com pagamento em 17 de 30 dias. App de esqui.
+
+Atualização dos anteriores: Nordpolgruß $17,480 (28 de 30 dias), nordiva.ai $5,099 (29 de 30 dias), Slane $1,529 (19 de 30 dias).
+
 ## 2026-12-20
 
 Filtro: 25 lidos, 4 stealth eliminados (um deles, hidden-business-103, com $21,907 e pagamento em 30 de 30 dias; outro, stealth-company-124, com $6,625 e MRR de $1,407 em 254 assinaturas; ambos anônimos). 1 novo dentro de US$ 1 mil a 20 mil, que **não passa no Teste final**. **Nenhum vencedor novo.**
