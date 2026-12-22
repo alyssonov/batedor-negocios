@@ -2,6 +2,17 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-22
+
+Filtro: 25 lidos, 3 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- Qian Cyber Temple: $867, com pagamento em 17 de 30 dias. "Templo chinês digital" com sorteio de bastão da sorte, mapas BaZi e leituras pagas a partir de US$ 12.
+- ThinkUI: $735, com pagamento em 21 de 30 dias e MRR de $374.
+- TopoSki: $571, com pagamento em 19 de 30 dias.
+
+Também perto: RoutineLab ($396, 22 de 30 dias, MRR $142 em 44 assinaturas; app de hábitos).
+Atualização dos anteriores: Nordpolgruß $18,808 (**29 de 30 dias**), Slane $1,589 (21 de 30 dias).
+
 ## 2026-12-21 (Semanal)
 
 Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
