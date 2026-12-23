@@ -2,6 +2,14 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-23
+
+Filtro: 25 lidos, 5 stealth eliminados (um deles, private-venture-130, com $35,051 e MRR de $24,729 em 1.366 assinaturas, anônimo e acima do teto). 1 vencedor novo dentro de US$ 1 mil a 20 mil.
+
+1. Memory Film | https://www.memoryfilm.app/ | https://trustmrr.com/startup/memory-film | $4,576 (12 de 30 dias; maior dia 25%; **$4,249 nos últimos 7 dias**) | Stripe | vazio | 2026-12-23 | 18/25 (pagamentos 3, crescimento 5, encaixe 4, demanda 4, vender só 2) | **steal-ready no limite** (um filme curto feito por IA a partir das suas fotos, com roteiro, narração e música, como presente; muito sazonal, pico de Natal)
+
+Atualização dos anteriores: **Nordpolgruß passou do teto** ($20,068, 30 de 30 dias) e saiu do filtro. Slane $1,668 (21 de 30 dias). Os mais próximos entre os novos ficaram abaixo de US$ 1 mil: Qian Cyber Temple ($923, 18 de 30 dias), ThinkUI ($887, 22 de 30 dias) e TopoSki ($593, 20 de 30 dias).
+
 ## 2026-12-22
 
 Filtro: 25 lidos, 3 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
