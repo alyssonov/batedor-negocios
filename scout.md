@@ -1,13 +1,13 @@
-# scout.md — 2026-12-23 (25 de 25)
+# scout.md — 2026-12-24 (25 de 25)
 
-> Fonte: https://trustmrr.com/api/ai/discovery → `fastestGrowingStartups`. Rodada Diária de 2026-12-23. Abriram 25, não abriram 0.
+> Fonte: https://trustmrr.com/api/ai/discovery → `fastestGrowingStartups`. Rodada Diária de 2026-12-24. Abriram 25, não abriram 0.
 
 ## 1. Bemoa Home (bemoa-home)
 - TrustMRR: https://trustmrr.com/startup/bemoa-home.md
 - Site: https://bemoahome.com/
 - Provedor de pagamento: Shopify (OAuth connection)
 - stealthMode: false
-- Revenue: Last 24 hours $0.00 | Last 7 days $1,333 | Last 30 days $15,084 | Last 3 months $15,086 | Last 6 months $15,086 | Last 12 months $15,086 | All time $15,086 | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 24 hours $0.00 | Last 7 days $0.00 | Last 30 days $15,084 | Last 3 months $15,086 | Last 6 months $15,086 | Last 12 months $15,086 | All time $15,086 | MRR atual $0.00 | assinaturas ativas 0
 - Diário 30 dias: **10 de 30 dias com pagamento**, maior dia 2026-12-06 $4,358.00 (29% do total diário)
 - Mensal: 2026-11 $6,055 | 2026-12 $9,031
 - Canais (TrustMRR): Facebook, Instagram, Meta Ads, Pinterest
@@ -19,7 +19,7 @@
 - Provedor de pagamento: razorpay (API key)
 - stealthMode: false
 - Revenue: Last 24 hours $0.00 | Last 7 days $0.00 | Last 30 days $538 | Last 3 months $539 | Last 6 months $539 | Last 12 months $539 | All time $539 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **1 de 30 dias com pagamento**, maior dia 2026-11-24 $538.00 (100% do total diário)
+- Diário 30 dias: **0 de 30 dias com pagamento**, maior dia nenhum
 - Mensal: 2026-11 $539
 - Canais (TrustMRR): SEO, Content marketing
 - Seguidores do fundador no X: 0
@@ -40,7 +40,7 @@
 - Site: https://premierdelaclasse.lol/
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: false
-- Revenue: Last 24 hours $0.00 | Last 7 days $10.70 | Last 30 days $7,819 | Last 3 months $10,303 | Last 6 months $15,531 | Last 12 months $15,538 | All time $15,538 | MRR atual $30.99 | assinaturas ativas 1
+- Revenue: Last 24 hours $0.00 | Last 7 days $10.70 | Last 30 days $7,819 | Last 3 months $10,303 | Last 6 months $15,531 | Last 12 months $15,538 | All time $15,538 | MRR atual $30.95 | assinaturas ativas 1
 - Diário 30 dias: **5 de 30 dias com pagamento**, maior dia 2026-12-14 $7,750.00 (99% do total diário)
 - Mensal: 2026-05 $7.00 | 2026-08 $4,174 | 2026-09 $1,355 | 2026-10 $2,181 | 2026-11 $2.20 | 2026-12 $7,818
 - Canais (TrustMRR): vazio
@@ -51,9 +51,9 @@
 - Site: não informado na API
 - Provedor de pagamento: razorpay (API key)
 - stealthMode: true
-- Revenue: Last 24 hours $4.29 | Last 7 days $3,711 | Last 30 days $44,617 | Last 3 months $44,630 | Last 6 months $44,630 | Last 12 months $44,630 | All time $44,631 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **18 de 30 dias com pagamento**, maior dia 2026-12-15 $15,930.00 (36% do total diário)
-- Mensal: 2026-11 $16.03 | 2026-12 $44,614
+- Revenue: Last 24 hours $0.00 | Last 7 days $3,705 | Last 30 days $45,634 | Last 3 months $45,648 | Last 6 months $45,648 | Last 12 months $45,648 | All time $45,648 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **18 de 30 dias com pagamento**, maior dia 2026-12-15 $15,930.00 (35% do total diário)
+- Mensal: 2026-11 $16.03 | 2026-12 $45,632
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 20
 
@@ -62,13 +62,24 @@
 - Site: https://thinkui.xyz/
 - Provedor de pagamento: Polar (API key)
 - stealthMode: false
-- Revenue: Last 24 hours $152 | Last 7 days $332 | Last 30 days $887 | Last 3 months $888 | Last 6 months $888 | Last 12 months $888 | All time $888 | MRR atual $347 | assinaturas ativas 44
-- Diário 30 dias: **22 de 30 dias com pagamento**, maior dia 2026-12-11 $164.00 (18% do total diário)
-- Mensal: 2026-11 $48.44 | 2026-12 $839
+- Revenue: Last 24 hours $7.99 | Last 7 days $340 | Last 30 days $895 | Last 3 months $896 | Last 6 months $896 | Last 12 months $896 | All time $896 | MRR atual $342 | assinaturas ativas 44
+- Diário 30 dias: **23 de 30 dias com pagamento**, maior dia 2026-12-11 $164.00 (18% do total diário)
+- Mensal: 2026-11 $48.44 | 2026-12 $847
 - Canais (TrustMRR): X / Twitter, X Ads, Threads
 - Seguidores do fundador no X: 1,535
 
-## 7. Luce (luce)
+## 7. Qian Cyber Temple (cyber-temple)
+- TrustMRR: https://trustmrr.com/startup/cyber-temple.md
+- Site: https://qiantemple.online/
+- Provedor de pagamento: Stripe (API key)
+- stealthMode: false
+- Revenue: Last 24 hours $69.17 | Last 7 days $155 | Last 30 days $992 | Last 3 months $993 | Last 6 months $993 | Last 12 months $993 | All time $993 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **19 de 30 dias com pagamento**, maior dia 2026-12-14 $112.00 (11% do total diário)
+- Mensal: 2026-11 $161 | 2026-12 $832
+- Canais (TrustMRR): Facebook
+- Seguidores do fundador no X: 24
+
+## 8. Luce (luce)
 - TrustMRR: https://trustmrr.com/startup/luce.md
 - Site: https://www.agency.luce.sh/
 - Provedor de pagamento: Stripe (API key)
@@ -79,38 +90,27 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 6,569
 
-## 8. Qian Cyber Temple (cyber-temple)
-- TrustMRR: https://trustmrr.com/startup/cyber-temple.md
-- Site: https://qiantemple.online/
-- Provedor de pagamento: Stripe (API key)
-- stealthMode: false
-- Revenue: Last 24 hours $56.25 | Last 7 days $85.84 | Last 30 days $923 | Last 3 months $924 | Last 6 months $924 | Last 12 months $924 | All time $924 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **18 de 30 dias com pagamento**, maior dia 2026-12-14 $112.00 (12% do total diário)
-- Mensal: 2026-11 $161 | 2026-12 $763
-- Canais (TrustMRR): Facebook
-- Seguidores do fundador no X: 24
-
-## 9. Nordpolgruß (nordpolgruss)
-- TrustMRR: https://trustmrr.com/startup/nordpolgruss.md
-- Site: https://nordpolgruss.de/
-- Provedor de pagamento: Stripe (API key)
-- stealthMode: false
-- Revenue: Last 24 hours $1,143 | Last 7 days $5,758 | Last 30 days $20,068 | Last 3 months $20,778 | Last 6 months $24,484 | Last 12 months $24,484 | All time $24,484 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **30 de 30 dias com pagamento**, maior dia 2026-12-13 $1,154.00 (6% do total diário)
-- Mensal: 2026-08 $1,930 | 2026-09 $2,011 | 2026-10 $421 | 2026-11 $1,881 | 2026-12 $18,242
-- Canais (TrustMRR): Meta Ads, Facebook, TikTok, Instagram
-- Seguidores do fundador no X: 0
-
-## 10. Notary Ninjas, LLC (notary-ninjas-llc)
+## 9. Notary Ninjas, LLC (notary-ninjas-llc)
 - TrustMRR: https://trustmrr.com/startup/notary-ninjas-llc.md
 - Site: https://www.brooklynnotaryninjas.com/
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: false
-- Revenue: Last 24 hours $600 | Last 7 days $600 | Last 30 days $600 | Last 3 months $602 | Last 6 months $874 | Last 12 months $1,008 | All time $1,008 | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 24 hours $0.00 | Last 7 days $600 | Last 30 days $600 | Last 3 months $602 | Last 6 months $874 | Last 12 months $1,008 | All time $1,008 | MRR atual $0.00 | assinaturas ativas 0
 - Diário 30 dias: **1 de 30 dias com pagamento**, maior dia 2026-12-22 $600.00 (100% do total diário)
 - Mensal: 2026-05 $54.00 | 2026-06 $160 | 2026-07 $125 | 2026-08 $37.00 | 2026-09 $30.00 | 2026-11 $2.00 | 2026-12 $600
 - Canais (TrustMRR): SEO
 - Seguidores do fundador no X: 10
+
+## 10. TopoSki (toposki)
+- TrustMRR: https://trustmrr.com/startup/toposki.md
+- Site: não informado na API
+- Provedor de pagamento: RevenueCat (API key)
+- stealthMode: false
+- Revenue: Last 24 hours $0.00 | Last 7 days $146 | Last 30 days $604 | Last 3 months $606 | Last 6 months $606 | Last 12 months $606 | All time $606 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **21 de 30 dias com pagamento**, maior dia 2026-12-12 $65.64 (11% do total diário)
+- Mensal: 2026-10 $0.00 | 2026-11 $2.18 | 2026-12 $604
+- Canais (TrustMRR): App store optimization, Instagram, Facebook, TikTok, YouTube
+- Seguidores do fundador no X: 130
 
 ## 11. Adverse Monitor (adverse-monitor)
 - TrustMRR: https://trustmrr.com/startup/adverse-monitor.md
@@ -123,95 +123,117 @@
 - Canais (TrustMRR): Blog, SEO
 - Seguidores do fundador no X: 0
 
-## 12. TopoSki (toposki)
-- TrustMRR: https://trustmrr.com/startup/toposki.md
-- Site: não informado na API
-- Provedor de pagamento: RevenueCat (API key)
-- stealthMode: false
-- Revenue: Last 24 hours $0.00 | Last 7 days $171 | Last 30 days $593 | Last 3 months $595 | Last 6 months $595 | Last 12 months $595 | All time $595 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **20 de 30 dias com pagamento**, maior dia 2026-12-12 $65.64 (11% do total diário)
-- Mensal: 2026-10 $0.00 | 2026-11 $2.18 | 2026-12 $593
-- Canais (TrustMRR): App store optimization, Instagram, Facebook, TikTok, YouTube
-- Seguidores do fundador no X: 130
-
-## 13. SETUPCLAW (setupclaw-1)
+## 12. SETUPCLAW (setupclaw-1)
 - TrustMRR: https://trustmrr.com/startup/setupclaw-1.md
 - Site: https://setupclaw.live/
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: false
-- Revenue: Last 24 hours $0.00 | Last 7 days $539 | Last 30 days $539 | Last 3 months $871 | Last 6 months $5,444 | Last 12 months $12,862 | All time $33,425 | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 24 hours $0.00 | Last 7 days $536 | Last 30 days $539 | Last 3 months $871 | Last 6 months $5,444 | Last 12 months $12,862 | All time $33,425 | MRR atual $0.00 | assinaturas ativas 0
 - Diário 30 dias: **2 de 30 dias com pagamento**, maior dia 2026-12-21 $536.00 (99% do total diário)
 - Mensal: 2026-02 $525 | 2026-03 $1,000 | 2026-04 $1,500 | 2026-05 $2,500 | 2026-06 $5,303 | 2026-07 $1,000 | 2026-08 $163 | 2026-10 $330 | 2026-11 $2.00 | 2026-12 $539
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 3,648
+
+## 13. Door a Day (private-enterprise-98)
+- TrustMRR: https://trustmrr.com/startup/private-enterprise-98.md
+- Site: não informado na API
+- Provedor de pagamento: Stripe (API key)
+- stealthMode: false
+- Revenue: Last 24 hours $0.00 | Last 7 days $0.00 | Last 30 days $1,460 | Last 3 months $1,466 | Last 6 months $1,466 | Last 12 months $1,466 | All time $1,466 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **8 de 30 dias com pagamento**, maior dia 2026-12-01 $935.00 (64% do total diário)
+- Mensal: 2026-11 $23.96 | 2026-12 $1,442
+- Canais (TrustMRR): vazio
+- Seguidores do fundador no X: 0
 
 ## 14. Anonymous startup (stealth-company-105)
 - TrustMRR: https://trustmrr.com/startup/stealth-company-105.md
 - Site: não informado na API
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: true
-- Revenue: Last 24 hours $1,162 | Last 7 days $4,028 | Last 30 days $4,305 | Last 3 months $4,325 | Last 6 months $4,325 | Last 12 months $4,325 | All time $4,325 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **10 de 30 dias com pagamento**, maior dia 2026-12-22 $1,162.00 (27% do total diário)
-- Mensal: 2026-11 $19.99 | 2026-12 $4,305
+- Revenue: Last 24 hours $319 | Last 7 days $4,300 | Last 30 days $4,625 | Last 3 months $4,645 | Last 6 months $4,645 | Last 12 months $4,645 | All time $4,645 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **11 de 30 dias com pagamento**, maior dia 2026-12-22 $1,162.00 (25% do total diário)
+- Mensal: 2026-11 $19.99 | 2026-12 $4,625
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 3,689
 
-## 15. Polish Perfect (polish-perfect)
-- TrustMRR: https://trustmrr.com/startup/polish-perfect.md
-- Site: https://polishperfect.co/
-- Provedor de pagamento: Stripe (API key)
-- stealthMode: false
-- Revenue: Last 24 hours $0.00 | Last 7 days $0.00 | Last 30 days $100 | Last 3 months $101 | Last 6 months $101 | Last 12 months $101 | All time $101 | MRR atual $16.69 | assinaturas ativas 3
-- Diário 30 dias: **1 de 30 dias com pagamento**, maior dia 2026-11-24 $100.00 (100% do total diário)
-- Mensal: 2026-10 $0.50 | 2026-11 $100
-- Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 0
-
-## 16. GullyHire (gullyhire)
-- TrustMRR: https://trustmrr.com/startup/gullyhire.md
-- Site: https://gullyhire.in/
-- Provedor de pagamento: Dodo Payments (API key)
-- stealthMode: false
-- Revenue: Last 24 hours $5.36 | Last 7 days $55.44 | Last 30 days $200 | Last 3 months $201 | Last 6 months $201 | Last 12 months $201 | All time $201 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **25 de 30 dias com pagamento**, maior dia 2026-12-16 $24.28 (12% do total diário)
-- Mensal: 2026-11 $29.39 | 2026-12 $172
-- Canais (TrustMRR): SEO, Newsletter, Reddit, Affiliate, Instagram, LinkedIn
-- Seguidores do fundador no X: 615
-
-## 17. HolyShot.ai (holyshot-ai)
+## 15. HolyShot.ai (holyshot-ai)
 - TrustMRR: https://trustmrr.com/startup/holyshot-ai.md
 - Site: https://holyshot.ai/
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: false
-- Revenue: Last 24 hours $0.00 | Last 7 days $29.00 | Last 30 days $106 | Last 3 months $107 | Last 6 months $107 | Last 12 months $145 | All time $195 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **3 de 30 dias com pagamento**, maior dia 2026-12-13 $48.00 (45% do total diário)
-- Mensal: 2026-01 $32.00 | 2026-02 $6.00 | 2026-11 $0.60 | 2026-12 $106
+- Revenue: Last 24 hours $29.00 | Last 7 days $58.00 | Last 30 days $135 | Last 3 months $136 | Last 6 months $136 | Last 12 months $174 | All time $224 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **4 de 30 dias com pagamento**, maior dia 2026-12-13 $48.00 (36% do total diário)
+- Mensal: 2026-01 $32.00 | 2026-02 $6.00 | 2026-11 $0.60 | 2026-12 $135
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 511
 
-## 18. Slane (slane)
+## 16. Nordpolgruß (nordpolgruss)
+- TrustMRR: https://trustmrr.com/startup/nordpolgruss.md
+- Site: https://nordpolgruss.de/
+- Provedor de pagamento: Stripe (API key)
+- stealthMode: false
+- Revenue: Last 24 hours $1,544 | Last 7 days $6,664 | Last 30 days $21,127 | Last 3 months $21,881 | Last 6 months $25,587 | Last 12 months $25,587 | All time $25,614 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **30 de 30 dias com pagamento**, maior dia 2026-12-23 $1,262.00 (6% do total diário)
+- Mensal: 2026-08 $1,930 | 2026-09 $2,011 | 2026-10 $421 | 2026-11 $1,881 | 2026-12 $19,345
+- Canais (TrustMRR): Meta Ads, Facebook, TikTok, Instagram
+- Seguidores do fundador no X: 0
+
+## 17. Anonymous startup (stealth-venture-76)
+- TrustMRR: https://trustmrr.com/startup/stealth-venture-76.md
+- Site: não informado na API
+- Provedor de pagamento: RevenueCat (API key)
+- stealthMode: true
+- Revenue: Last 24 hours $31.96 | Last 7 days $3,061 | Last 30 days $12,511 | Last 3 months $12,570 | Last 6 months $12,570 | Last 12 months $12,570 | All time $12,570 | MRR atual $20,061 | assinaturas ativas 683
+- Diário 30 dias: **29 de 30 dias com pagamento**, maior dia 2026-12-16 $1,086.00 (9% do total diário)
+- Mensal: 2026-09 $0.00 | 2026-10 $0.00 | 2026-11 $430 | 2026-12 $12,140
+- Canais (TrustMRR): vazio
+- Seguidores do fundador no X: 7
+
+## 18. GullyHire (gullyhire)
+- TrustMRR: https://trustmrr.com/startup/gullyhire.md
+- Site: https://gullyhire.in/
+- Provedor de pagamento: Dodo Payments (API key)
+- stealthMode: false
+- Revenue: Last 24 hours $4.29 | Last 7 days $38.15 | Last 30 days $202 | Last 3 months $203 | Last 6 months $203 | Last 12 months $203 | All time $203 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **26 de 30 dias com pagamento**, maior dia 2026-12-16 $24.28 (12% do total diário)
+- Mensal: 2026-11 $29.39 | 2026-12 $174
+- Canais (TrustMRR): SEO, Newsletter, Reddit, Affiliate, Instagram, LinkedIn
+- Seguidores do fundador no X: 615
+
+## 19. Slane (slane)
 - TrustMRR: https://trustmrr.com/startup/slane.md
 - Site: https://slane.app/
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: false
-- Revenue: Last 24 hours $79.00 | Last 7 days $462 | Last 30 days $1,668 | Last 3 months $1,678 | Last 6 months $1,678 | Last 12 months $1,678 | All time $1,678 | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 24 hours $0.00 | Last 7 days $417 | Last 30 days $1,668 | Last 3 months $1,678 | Last 6 months $1,678 | Last 12 months $1,678 | All time $1,678 | MRR atual $0.00 | assinaturas ativas 0
 - Diário 30 dias: **21 de 30 dias com pagamento**, maior dia 2026-12-12 $173.00 (10% do total diário)
 - Mensal: 2026-11 $10.00 | 2026-12 $1,668
 - Canais (TrustMRR): SEO, Newsletter, Content marketing, Blog, X / Twitter
 - Seguidores do fundador no X: 5,433
 
-## 19. Memory Film (memory-film)
+## 20. Memory Film (memory-film)
 - TrustMRR: https://trustmrr.com/startup/memory-film.md
 - Site: https://www.memoryfilm.app/
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: false
-- Revenue: Last 24 hours $1,106 | Last 7 days $4,249 | Last 30 days $4,576 | Last 3 months $4,607 | Last 6 months $4,607 | Last 12 months $4,607 | All time $4,607 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **12 de 30 dias com pagamento**, maior dia 2026-12-22 $1,159.00 (25% do total diário)
-- Mensal: 2026-11 $64.67 | 2026-12 $4,543
+- Revenue: Last 24 hours $933 | Last 7 days $4,503 | Last 30 days $4,902 | Last 3 months $4,933 | Last 6 months $4,933 | Last 12 months $4,933 | All time $4,933 | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: **12 de 30 dias com pagamento**, maior dia 2026-12-22 $1,159.00 (24% do total diário)
+- Mensal: 2026-11 $64.67 | 2026-12 $4,869
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 885
 
-## 20. Ciny (ciny)
+## 21. GTA VI Manual (gta-vi-manual)
+- TrustMRR: https://trustmrr.com/startup/gta-vi-manual.md
+- Site: https://www.gta6-manual.com/
+- Provedor de pagamento: RevenueCat (API key)
+- stealthMode: false
+- Revenue: Last 24 hours $125 | Last 7 days $1,217 | Last 30 days $3,180 | Last 3 months $3,180 | Last 6 months $3,180 | Last 12 months $3,180 | All time $3,180 | MRR atual $255 | assinaturas ativas 98
+- Diário 30 dias: **30 de 30 dias com pagamento**, maior dia 2026-12-21 $263.00 (8% do total diário)
+- Mensal: 2026-10 $0.00 | 2026-11 $446 | 2026-12 $2,734
+- Canais (TrustMRR): App store optimization
+- Seguidores do fundador no X: 0
+
+## 22. Ciny (ciny)
 - TrustMRR: https://trustmrr.com/startup/ciny.md
 - Site: https://ciny.io/
 - Provedor de pagamento: Stripe (API key)
@@ -222,7 +244,7 @@
 - Canais (TrustMRR): SEO, Blog, X / Twitter, Email marketing
 - Seguidores do fundador no X: 17
 
-## 21. Faceless Vidz (faceless-vidz)
+## 23. Faceless Vidz (faceless-vidz)
 - TrustMRR: https://trustmrr.com/startup/faceless-vidz.md
 - Site: https://www.facelessvidz.com/
 - Provedor de pagamento: Stripe (API key)
@@ -233,36 +255,14 @@
 - Canais (TrustMRR): SEO, Instagram, TikTok, YouTube, Affiliate
 - Seguidores do fundador no X: 0
 
-## 22. Anonymous startup (stealth-company-124)
+## 24. Anonymous startup (stealth-company-124)
 - TrustMRR: https://trustmrr.com/startup/stealth-company-124.md
 - Site: não informado na API
 - Provedor de pagamento: RevenueCat (API key)
 - stealthMode: true
-- Revenue: Last 24 hours $0.00 | Last 7 days $648 | Last 30 days $6,768 | Last 3 months $6,829 | Last 6 months $6,829 | Last 12 months $6,829 | All time $6,829 | MRR atual $1,429 | assinaturas ativas 259
+- Revenue: Last 24 hours $0.00 | Last 7 days $512 | Last 30 days $6,854 | Last 3 months $6,924 | Last 6 months $6,924 | Last 12 months $6,924 | All time $6,924 | MRR atual $1,445 | assinaturas ativas 261
 - Diário 30 dias: **27 de 30 dias com pagamento**, maior dia 2026-12-15 $1,099.00 (16% do total diário)
-- Mensal: 2026-09 $0.00 | 2026-10 $0.00 | 2026-11 $400 | 2026-12 $6,429
-- Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 0
-
-## 23. Anonymous startup (private-venture-130)
-- TrustMRR: https://trustmrr.com/startup/private-venture-130.md
-- Site: não informado na API
-- Provedor de pagamento: RevenueCat (API key)
-- stealthMode: true
-- Revenue: Last 24 hours $274 | Last 7 days $13,928 | Last 30 days $35,051 | Last 3 months $35,397 | Last 6 months $35,397 | Last 12 months $35,397 | All time $35,397 | MRR atual $24,729 | assinaturas ativas 1,366
-- Diário 30 dias: **30 de 30 dias com pagamento**, maior dia 2026-12-22 $2,964.00 (8% do total diário)
-- Mensal: 2026-10 $0.00 | 2026-11 $2,439 | 2026-12 $32,958
-- Canais (TrustMRR): App store optimization, TikTok, TikTok Ads
-- Seguidores do fundador no X: 398
-
-## 24. Anonymous startup (startup-f7f14e6b056f)
-- TrustMRR: https://trustmrr.com/startup/startup-f7f14e6b056f.md
-- Site: não informado na API
-- Provedor de pagamento: Stripe (API key)
-- stealthMode: true
-- Revenue: Last 24 hours $173 | Last 7 days $1,255 | Last 30 days $3,479 | Last 3 months $3,517 | Last 6 months $3,517 | Last 12 months $3,517 | All time $3,517 | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: **30 de 30 dias com pagamento**, maior dia 2026-12-03 $235.00 (7% do total diário)
-- Mensal: 2026-11 $433 | 2026-12 $3,083
+- Mensal: 2026-09 $0.00 | 2026-10 $0.00 | 2026-11 $400 | 2026-12 $6,524
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 0
 

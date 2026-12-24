@@ -1,20 +1,22 @@
-# Bom dia! Resumo de 2026-12-23 (Diária)
+# Bom dia! Resumo de 2026-12-24 (Diária)
 
 ## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **1 vencedor novo** no filtro, steal-ready no limite.
-2. **Memory Film** (18/25): um filme curto feito por IA a partir das suas fotos (roteiro, narração e música), vendido como presente de Natal. Fez $4,576, sendo **$4,249 nos últimos 7 dias**. A ficha está em `sheets/memory-film-2026-12-23.md`.
-3. **Nordpolgruß passou do teto** ($20,068) e saiu do filtro. Um stealth anônimo tem MRR de $24,729, sem dados para copiar.
+1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **2 novos** no filtro: 1 steal-ready (com ressalva de marca) e 1 dia de sorte.
+2. **GTA VI Manual** (21/25): app de guia offline para um jogo de lançamento gigante, com pagamento em **30 de 30 dias** e o fundador com 0 seguidores. Nasceu 10 dias antes do jogo. Copie o **modelo**, nunca a marca. A ficha está em `sheets/gta-vi-manual-2026-12-24.md`.
+3. **Door a Day** (calendário do Advento digital) é dia de sorte e só vende em dezembro. **Memory Film** subiu para $4,902.
 
-## Vencedor novo
-1. **Memory Film** com 18/25, **$4,576** em 30 dias (Stripe) e pagamento em 12 de 30 dias. De US$ 39,92 a 55,92 por filme (site, com desconto). O fundador tem 885 seguidores no X.
-   - **WHY THIS COULD FAIL:** é extremamente sazonal (quase tudo na semana do Natal), o custo de vídeo por IA é alto, há risco de imagem e consentimento ao usar rostos, a qualidade pode variar (com reembolsos) e a concorrência está crescendo.
+## Vencedores novos
+1. **GTA VI Manual** com 21/25, **$3,180** em 30 dias (RevenueCat) e pagamento em **30 de 30 dias**. MRR de $255 em 98 assinaturas, a US$ 4,99 por mês ou US$ 14,99 vitalício.
+   - **WHY THIS COULD FAIL:** risco de marca (usa o nome do jogo), vida curta depois do lançamento, guias grátis em todo lugar, muito trabalho de conteúdo e depende de acertar o próximo grande lançamento.
+2. **Door a Day** com 7/25, **$1,460** em 30 dias (Stripe) e pagamento em 8 de 30 dias.
+   - **WHY THIS COULD FAIL:** 64% da receita veio num dia (01/12), só vende em dezembro e não tem site.
 
-## A ficha em 5 linhas (`sheets/memory-film-2026-12-23.md`)
-1. **Demanda:** fazer um filme de aniversário, casamento ou memorial leva horas. Aqui leva minutos, e você vê antes de pagar (TrustMRR).
-2. **Oferta:** prévia grátis, depois US$ 39,92 a 55,92 por 90 segundos a 3 minutos, com extras como livro em PDF, revisão ou reembolso em 14 dias, pago via Stripe.
-3. **Canais:** vazio no TrustMRR. O site é focado no Natal.
-4. **Meu ângulo:** filmes de homenagem e memorial o ano todo, parceria com fotógrafos e cerimonialistas, e datas do ano inteiro com plano família.
-5. **Versão Brasil:** Dia das Mães, casamento e 15 anos com narração em português, Pix e parcelamento, e a *sugestão* de R$ 59 a 119. Não pesquisei a demanda BR.
+## A ficha em 5 linhas (`sheets/gta-vi-manual-2026-12-24.md`)
+1. **Demanda:** guias confiáveis num lugar só, offline, em vez de fontes espalhadas (TrustMRR).
+2. **Oferta:** 134 missões, 61 cheats, mapa e checklist de 100% offline, a US$ 4,99 por mês ou US$ 14,99 vitalício, pagos dentro do app.
+3. **Canais:** App Store Optimization (TrustMRR) e guias grátis no site em 4 idiomas (SEO).
+4. **Meu ângulo:** app pronto antes do próximo grande lançamento (com nome próprio), Android e PWA, e um app de companhia para vários jogos numa assinatura só.
+5. **Versão Brasil:** guias completos em português com SEO e app Android, com a *sugestão* de R$ 9,90 por mês. Não pesquisei a demanda BR.
 
 ## Esperando sua resposta
 - **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **AiWings**, o **AgentedSEO**, o **TidyShelf** ou o **dustyPad**.

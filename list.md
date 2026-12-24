@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-24
+
+Filtro: 25 lidos, 4 stealth eliminados (um deles, stealth-venture-76, com MRR de $20,061 em 683 assinaturas, anônimo). 2 novos dentro de US$ 1 mil a 20 mil: 1 steal-ready e 1 que não passa no Teste final.
+
+1. GTA VI Manual | https://www.gta6-manual.com/ | https://trustmrr.com/startup/gta-vi-manual | $3,180 (**30 de 30 dias**; maior dia 8%) | RevenueCat | App Store Optimization (TrustMRR) | 2026-12-24 | 21/25 (pagamentos 5, crescimento 5, encaixe 4, demanda 4, vender só 3) | **steal-ready com ressalva de marca** (guia e app de companhia para um jogo de lançamento gigante: missões, cheats, mapa e checklist de 100%, offline no iPhone; US$ 4,99 por mês ou US$ 14,99 vitalício; diz ser fã não oficial; fundador com 0 seguidores)
+2. Door a Day | site não informado | https://trustmrr.com/startup/private-enterprise-98 | $1,460 (8 de 30 dias; **$935 em 01/12 = 64%**) | Stripe | vazio | 2026-12-24 | 7/25 | não (calendário do Advento digital personalizado para casais; só vende em dezembro e não tem site)
+
+Atualização dos anteriores: Memory Film $4,902 (12 de 30 dias), Slane $1,668, Nordpolgruß $21,127 (acima do teto).
+
 ## 2026-12-23
 
 Filtro: 25 lidos, 5 stealth eliminados (um deles, private-venture-130, com $35,051 e MRR de $24,729 em 1.366 assinaturas, anônimo e acima do teto). 1 vencedor novo dentro de US$ 1 mil a 20 mil.
