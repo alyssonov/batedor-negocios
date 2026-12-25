@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-25
+
+Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- Qian Cyber Temple: $992, com pagamento em 19 de 30 dias. Leituras de astrologia chinesa.
+- ThinkUI: $900, com pagamento em 23 de 30 dias e MRR de $332.
+- TopoSki: $622, com pagamento em 22 de 30 dias. App de esqui.
+
+Atualização dos anteriores: Memory Film $5,934 (13 de 30 dias), Slane $1,683 (22 de 30 dias), Nordpolgruß $21,797 (acima do teto).
+
 ## 2026-12-24
 
 Filtro: 25 lidos, 4 stealth eliminados (um deles, stealth-venture-76, com MRR de $20,061 em 683 assinaturas, anônimo). 2 novos dentro de US$ 1 mil a 20 mil: 1 steal-ready e 1 que não passa no Teste final.

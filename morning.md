@@ -1,22 +1,19 @@
-# Bom dia! Resumo de 2026-12-24 (Diária)
+# Bom dia! Resumo de 2026-12-25 (Diária)
+
+**Nenhum vencedor novo hoje.** Os novos que chegaram perto ficaram abaixo de US$ 1 mil.
 
 ## O dia em 3 linhas
-1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Há **2 novos** no filtro: 1 steal-ready (com ressalva de marca) e 1 dia de sorte.
-2. **GTA VI Manual** (21/25): app de guia offline para um jogo de lançamento gigante, com pagamento em **30 de 30 dias** e o fundador com 0 seguidores. Nasceu 10 dias antes do jogo. Copie o **modelo**, nunca a marca. A ficha está em `sheets/gta-vi-manual-2026-12-24.md`.
-3. **Door a Day** (calendário do Advento digital) é dia de sorte e só vende em dezembro. **Memory Film** subiu para $4,902.
+1. Li os 25 negócios do TrustMRR às 04:55, e todos abriram. Nenhum novo dentro do filtro.
+2. **Memory Film** (filme por IA como presente) subiu para $5,934 na véspera de Natal. Espere queda forte a partir de amanhã.
+3. **Slane** segue estável e subindo: $1,683, com pagamento em 22 de 30 dias.
 
-## Vencedores novos
-1. **GTA VI Manual** com 21/25, **$3,180** em 30 dias (RevenueCat) e pagamento em **30 de 30 dias**. MRR de $255 em 98 assinaturas, a US$ 4,99 por mês ou US$ 14,99 vitalício.
-   - **WHY THIS COULD FAIL:** risco de marca (usa o nome do jogo), vida curta depois do lançamento, guias grátis em todo lugar, muito trabalho de conteúdo e depende de acertar o próximo grande lançamento.
-2. **Door a Day** com 7/25, **$1,460** em 30 dias (Stripe) e pagamento em 8 de 30 dias.
-   - **WHY THIS COULD FAIL:** 64% da receita veio num dia (01/12), só vende em dezembro e não tem site.
-
-## A ficha em 5 linhas (`sheets/gta-vi-manual-2026-12-24.md`)
-1. **Demanda:** guias confiáveis num lugar só, offline, em vez de fontes espalhadas (TrustMRR).
-2. **Oferta:** 134 missões, 61 cheats, mapa e checklist de 100% offline, a US$ 4,99 por mês ou US$ 14,99 vitalício, pagos dentro do app.
-3. **Canais:** App Store Optimization (TrustMRR) e guias grátis no site em 4 idiomas (SEO).
-4. **Meu ângulo:** app pronto antes do próximo grande lançamento (com nome próprio), Android e PWA, e um app de companhia para vários jogos numa assinatura só.
-5. **Versão Brasil:** guias completos em português com SEO e app Android, com a *sugestão* de R$ 9,90 por mês. Não pesquisei a demanda BR.
+## Os 3 mais próximos (novos)
+1. **Qian Cyber Temple:** $992 em 30 dias, pagamento em 19 de 30 dias. Leituras de astrologia chinesa a partir de US$ 12.
+   - **WHY THIS COULD FAIL:** está a US$ 8 do piso, é um nicho de misticismo e o pico é de leituras para 2027 (fim de ano).
+2. **ThinkUI:** $900 em 30 dias, pagamento em 23 de 30 dias, MRR de $332.
+   - **WHY THIS COULD FAIL:** está abaixo do piso e o valor está no design.
+3. **TopoSki:** $622 em 30 dias, pagamento em 22 de 30 dias.
+   - **WHY THIS COULD FAIL:** está abaixo do piso e é sazonal (esqui no inverno).
 
 ## Esperando sua resposta
 - **Decisão:** diga **"começa a fase 0"** para o lumabar, ou peça um plano para o **AiWings**, o **AgentedSEO**, o **TidyShelf** ou o **dustyPad**.
