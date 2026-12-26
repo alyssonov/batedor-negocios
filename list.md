@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-26
+
+Filtro: 25 lidos, 5 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- Qian Cyber Temple: $992, com pagamento em 19 de 30 dias.
+- TopoSki: $653, com pagamento em 23 de 30 dias.
+- PH Lifestyle: $553, com pagamento em 22 de 30 dias. Jogo multiplayer de "vida" grátis ambientado em Port Harcourt, Nigéria, para maiores de 18.
+
+Atualização dos anteriores: Memory Film $6,290 (13 de 30 dias), Slane $1,713 (23 de 30 dias).
+
 ## 2026-12-25
 
 Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
