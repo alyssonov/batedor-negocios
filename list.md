@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-27
+
+Filtro: 25 lidos, 3 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- TopoSki: $672, com pagamento em 25 de 30 dias.
+- PH Lifestyle: $593, com pagamento em 23 de 30 dias.
+- Notary Ninjas: $600, com pagamento em 1 de 30 dias (um pagamento só).
+
+Atualização dos anteriores: Memory Film $8,474 (15 de 30 dias), Slane $1,743 (24 de 30 dias). A Qian Cyber Temple saiu do top 25.
+
 ## 2026-12-26
 
 Filtro: 25 lidos, 5 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
