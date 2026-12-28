@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-28 (Semanal)
+
+Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- TopoSki: $682, com pagamento em 25 de 30 dias.
+- Notary Ninjas: $600, com pagamento em 1 de 30 dias.
+- SETUPCLAW: $539, com pagamento em 2 de 30 dias (99% num dia).
+
+Atualização dos anteriores: Memory Film $9,528 (16 de 30 dias), Slane $1,788 (25 de 30 dias).
+
 ## 2026-12-27
 
 Filtro: 25 lidos, 3 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
