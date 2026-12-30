@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-30
+
+Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo. Os dias com pagamento não estão disponíveis (formato novo do TrustMRR).
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- Qoest: $771 em 30 dias, MRR de $4,274 em 20 assinaturas.
+- TopoSki: $730 em 30 dias.
+- Notary Ninjas: $600 em 30 dias.
+
+Atualização dos anteriores: Memory Film $10,979, Slane $1,788.
+
 ## 2026-12-29
 
 Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo.
