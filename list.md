@@ -2,6 +2,15 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2026-12-31
+
+Filtro: 25 lidos, 6 stealth eliminados. 2 novos dentro de US$ 1 mil a 20 mil, os dois com **dias não verificados** (o TrustMRR não mostra mais a tabela diária), então nenhum é marcado steal-ready.
+
+1. Nostalgiebuch | https://kasse.nochmalwir.de/ (loja "Nochmal wir") | https://trustmrr.com/startup/nostalgiebuch | $13,084 (acumulado = 30 dias, ou seja, tudo no último mês) | Shopify | vazio | 2026-12-31 | 14/25 + dias ? (pagamentos ?, crescimento 4, encaixe 3, demanda 4, vender só 3) | não verificado (loja alemã de presentes personalizados de nostalgia: livro em PDF por €39, capa dura €49,99, vídeo €39, retrato animado €14,99 e pôster do céu estrelado €14,99; provavelmente pico de Natal)
+2. Toingg | https://toingg.com/ | https://trustmrr.com/startup/razorpay-business-8 | $7,820 (acumulado $29,359, fundada em 2024) | Razorpay | Instagram (TrustMRR) | 2026-12-31 | 11/25 + dias ? (pagamentos ?, crescimento 3, encaixe 2, demanda 3, vender só 3) | não (marca pessoal no Instagram para fundadores, com criadores contratados e pagos por resultado; é marketplace de serviço, não software solo)
+
+Atualização dos anteriores: Memory Film $11,476, Slane $1,788.
+
 ## 2026-12-30
 
 Filtro: 25 lidos, 4 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo. Os dias com pagamento não estão disponíveis (formato novo do TrustMRR).

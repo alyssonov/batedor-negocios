@@ -1,7 +1,7 @@
-# scout.md — 2026-12-30 (25 de 25)
+# scout.md — 2026-12-31 (25 de 25)
 
-> Fonte: https://trustmrr.com/api/ai/discovery → `fastestGrowingStartups`. Rodada Diária de 2026-12-30. Abriram 25, não abriram 0.
-> **Formato novo do TrustMRR (desde 29/12):** a seção Revenue só tem o total de 30 dias, o total acumulado e o crescimento. As tabelas diária e mensal não estão mais na página pública.
+> Fonte: https://trustmrr.com/api/ai/discovery → `fastestGrowingStartups`. Rodada Diária de 2026-12-31. Abriram 25, não abriram 0.
+> **Formato novo do TrustMRR (desde 29/12):** a seção Revenue só tem o total de 30 dias, o total acumulado e o crescimento.
 
 ## 1. RankHabit (rankhabit)
 - TrustMRR: https://trustmrr.com/startup/rankhabit.md
@@ -19,35 +19,24 @@
 - Site: https://www.fluxx.work/
 - Provedor de pagamento: razorpay (API key)
 - stealthMode: false
-- Revenue: Last 30 days $412 | All time $444 | Growth 30d +758855.7% | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 30 days $424 | All time $456 | Growth 30d +791041.5% | MRR atual $0.00 | assinaturas ativas 0
 - Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
 - Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
 - Canais (TrustMRR): Instagram, SEO, Meta Ads
 - Seguidores do fundador no X: 0
 
-## 3. outclass.design (outclass)
-- TrustMRR: https://trustmrr.com/startup/outclass.md
-- Site: https://outclass.design/
-- Provedor de pagamento: razorpay (API key)
-- stealthMode: false
-- Revenue: Last 30 days $54.10 | All time $54.11 | Growth 30d +501329.1% | MRR atual $49.60 | assinaturas ativas 8
-- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
-- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
-- Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 28
-
-## 4. Premierdelaclasse.lol (premierdelaclasse)
+## 3. Premierdelaclasse.lol (premierdelaclasse)
 - TrustMRR: https://trustmrr.com/startup/premierdelaclasse.md
 - Site: https://premierdelaclasse.lol/
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: false
-- Revenue: Last 30 days $7,818 | All time $15,538 | Growth 30d +355655.5% | MRR atual $30.80 | assinaturas ativas 1
+- Revenue: Last 30 days $7,818 | All time $15,538 | Growth 30d +355655.5% | MRR atual $30.79 | assinaturas ativas 1
 - Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
 - Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 0
 
-## 5. Anonymous startup (razorpay-business-12)
+## 4. Anonymous startup (razorpay-business-12)
 - TrustMRR: https://trustmrr.com/startup/razorpay-business-12.md
 - Site: não informado na API
 - Provedor de pagamento: razorpay (API key)
@@ -58,12 +47,23 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 20
 
+## 5. Anonymous startup (unnamed-company-91)
+- TrustMRR: https://trustmrr.com/startup/unnamed-company-91.md
+- Site: não informado na API
+- Provedor de pagamento: RevenueCat (API key)
+- stealthMode: true
+- Revenue: Last 30 days $38,678 | All time $38,678 | Growth 30d +200.0% | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
+- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
+- Canais (TrustMRR): vazio
+- Seguidores do fundador no X: 0
+
 ## 6. WBGK.in (wbgk)
 - TrustMRR: https://trustmrr.com/startup/wbgk.md
 - Site: https://www.wbgk.in/
 - Provedor de pagamento: razorpay (API key)
 - stealthMode: false
-- Revenue: Last 30 days $83.28 | All time $83.74 | Growth 30d +127919.6% | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 30 days $171 | All time $171 | Growth 30d +245821.3% | MRR atual $0.00 | assinaturas ativas 0
 - Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
 - Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
 - Canais (TrustMRR): Facebook, Instagram, YouTube
@@ -80,7 +80,18 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 6,569
 
-## 8. UGC Radar (ugcradar)
+## 8. Nostalgiebuch (nostalgiebuch)
+- TrustMRR: https://trustmrr.com/startup/nostalgiebuch.md
+- Site: https://ukzcpz-vv.myshopify.com/
+- Provedor de pagamento: Shopify (OAuth connection)
+- stealthMode: false
+- Revenue: Last 30 days $13,084 | All time $13,084 | Growth 30d +70461.2% | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
+- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
+- Canais (TrustMRR): vazio
+- Seguidores do fundador no X: 0
+
+## 9. UGC Radar (ugcradar)
 - TrustMRR: https://trustmrr.com/startup/ugcradar.md
 - Site: https://ugcradar.app/
 - Provedor de pagamento: razorpay (API key)
@@ -91,7 +102,7 @@
 - Canais (TrustMRR): Cold email, LinkedIn
 - Seguidores do fundador no X: 0
 
-## 9. HolyShot.ai (holyshot-ai)
+## 10. HolyShot.ai (holyshot-ai)
 - TrustMRR: https://trustmrr.com/startup/holyshot-ai.md
 - Site: https://holyshot.ai/
 - Provedor de pagamento: Stripe (API key)
@@ -102,7 +113,18 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 511
 
-## 10. Thumbdesk (thumbdesk)
+## 11. Anonymous startup (stealth-company-105)
+- TrustMRR: https://trustmrr.com/startup/stealth-company-105.md
+- Site: não informado na API
+- Provedor de pagamento: Stripe (API key)
+- stealthMode: true
+- Revenue: Last 30 days $8,053 | All time $8,073 | Growth 30d +40185.6% | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
+- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
+- Canais (TrustMRR): vazio
+- Seguidores do fundador no X: 3,689
+
+## 12. Thumbdesk (thumbdesk)
 - TrustMRR: https://trustmrr.com/startup/thumbdesk.md
 - Site: https://thumbdesk.com/
 - Provedor de pagamento: RevenueCat (API key)
@@ -113,18 +135,29 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 190
 
-## 11. Anonymous startup (stealth-company-105)
-- TrustMRR: https://trustmrr.com/startup/stealth-company-105.md
+## 13. Toingg (razorpay-business-8)
+- TrustMRR: https://trustmrr.com/startup/razorpay-business-8.md
+- Site: https://toingg.com/
+- Provedor de pagamento: razorpay (API key)
+- stealthMode: false
+- Revenue: Last 30 days $7,820 | All time $29,359 | Growth 30d +35864.2% | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
+- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
+- Canais (TrustMRR): Instagram
+- Seguidores do fundador no X: 469
+
+## 14. Anonymous startup (stealth-company-138)
+- TrustMRR: https://trustmrr.com/startup/stealth-company-138.md
 - Site: não informado na API
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: true
-- Revenue: Last 30 days $7,182 | All time $7,202 | Growth 30d +35828.9% | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 30 days $1,705 | All time $1,705 | Growth 30d 0.0% | MRR atual $1,938 | assinaturas ativas 66
 - Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
 - Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
 - Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 3,689
+- Seguidores do fundador no X: 520
 
-## 12. TopoSki (toposki)
+## 15. TopoSki (toposki)
 - TrustMRR: https://trustmrr.com/startup/toposki.md
 - Site: não informado na API
 - Provedor de pagamento: RevenueCat (API key)
@@ -135,7 +168,7 @@
 - Canais (TrustMRR): App store optimization, Instagram, Facebook, TikTok, YouTube
 - Seguidores do fundador no X: 130
 
-## 13. Notary Ninjas, LLC (notary-ninjas-llc)
+## 16. Notary Ninjas, LLC (notary-ninjas-llc)
 - TrustMRR: https://trustmrr.com/startup/notary-ninjas-llc.md
 - Site: https://www.brooklynnotaryninjas.com/
 - Provedor de pagamento: Stripe (API key)
@@ -146,7 +179,7 @@
 - Canais (TrustMRR): SEO
 - Seguidores do fundador no X: 10
 
-## 14. SETUPCLAW (setupclaw-1)
+## 17. SETUPCLAW (setupclaw-1)
 - TrustMRR: https://trustmrr.com/startup/setupclaw-1.md
 - Site: https://setupclaw.live/
 - Provedor de pagamento: Stripe (API key)
@@ -157,7 +190,29 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 3,648
 
-## 15. Slane (slane)
+## 18. Memory Film (memory-film)
+- TrustMRR: https://trustmrr.com/startup/memory-film.md
+- Site: https://www.memoryfilm.app/
+- Provedor de pagamento: Stripe (API key)
+- stealthMode: false
+- Revenue: Last 30 days $11,476 | All time $11,541 | Growth 30d +17645.3% | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
+- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
+- Canais (TrustMRR): vazio
+- Seguidores do fundador no X: 885
+
+## 19. JOVITA AI (jovita)
+- TrustMRR: https://trustmrr.com/startup/jovita.md
+- Site: https://usejovita.com/
+- Provedor de pagamento: RevenueCat (API key), Stripe (API key)
+- stealthMode: false
+- Revenue: Last 30 days $341 | All time $434 | Growth 30d +18052.7% | MRR atual $0.00 | assinaturas ativas 0
+- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
+- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
+- Canais (TrustMRR): vazio
+- Seguidores do fundador no X: 2,530
+
+## 20. Slane (slane)
 - TrustMRR: https://trustmrr.com/startup/slane.md
 - Site: https://slane.app/
 - Provedor de pagamento: Stripe (API key)
@@ -168,18 +223,7 @@
 - Canais (TrustMRR): SEO, Newsletter, Content marketing, Blog, X / Twitter
 - Seguidores do fundador no X: 5,433
 
-## 16. Memory Film (memory-film)
-- TrustMRR: https://trustmrr.com/startup/memory-film.md
-- Site: https://www.memoryfilm.app/
-- Provedor de pagamento: Stripe (API key)
-- stealthMode: false
-- Revenue: Last 30 days $10,979 | All time $11,044 | Growth 30d +16876.9% | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
-- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
-- Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 885
-
-## 17. Abun.com (abun-com)
+## 21. Abun.com (abun-com)
 - TrustMRR: https://trustmrr.com/startup/abun-com.md
 - Site: https://abun.com/
 - Provedor de pagamento: Stripe (API key)
@@ -190,29 +234,18 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 255
 
-## 18. JOVITA AI (jovita)
-- TrustMRR: https://trustmrr.com/startup/jovita.md
-- Site: https://apps.apple.com/us/app/jovita-ai-agents-for-work/id6761273313?uo=4
-- Provedor de pagamento: RevenueCat (API key), Stripe (API key)
-- stealthMode: false
-- Revenue: Last 30 days $321 | All time $414 | Growth 30d +10605.9% | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
-- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
-- Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 2,530
-
-## 19. Anonymous startup (hidden-business-35)
-- TrustMRR: https://trustmrr.com/startup/hidden-business-35.md
+## 22. Anonymous startup (stealth-company-149)
+- TrustMRR: https://trustmrr.com/startup/stealth-company-149.md
 - Site: não informado na API
 - Provedor de pagamento: Stripe (API key)
 - stealthMode: true
-- Revenue: Last 30 days $963 | All time $972 | Growth 30d +10604.8% | MRR atual $0.00 | assinaturas ativas 0
+- Revenue: Last 30 days $2,215 | All time $2,236 | MRR atual $85.62 | assinaturas ativas 9
 - Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
 - Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 0
 
-## 20. HUMANISE (humanise)
+## 23. HUMANISE (humanise)
 - TrustMRR: https://trustmrr.com/startup/humanise.md
 - Site: https://thehumanise.app/
 - Provedor de pagamento: Dodo Payments (API key)
@@ -223,7 +256,7 @@
 - Canais (TrustMRR): SEO, Reddit, Google Ads
 - Seguidores do fundador no X: 13
 
-## 21. Qoest (qoest)
+## 24. Qoest (qoest)
 - TrustMRR: https://trustmrr.com/startup/qoest.md
 - Site: https://qoest.lemonsqueezy.com/
 - Provedor de pagamento: Lemon Squeezy (API key)
@@ -234,45 +267,12 @@
 - Canais (TrustMRR): vazio
 - Seguidores do fundador no X: 395
 
-## 22. Door a Day (private-enterprise-98)
-- TrustMRR: https://trustmrr.com/startup/private-enterprise-98.md
-- Site: não informado na API
-- Provedor de pagamento: Stripe (API key)
-- stealthMode: false
-- Revenue: Last 30 days $1,448 | All time $1,466 | Growth 30d +7957.0% | MRR atual $0.00 | assinaturas ativas 0
-- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
-- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
-- Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 0
-
-## 23. Anonymous startup (stealth-company-75)
+## 25. Anonymous startup (stealth-company-75)
 - TrustMRR: https://trustmrr.com/startup/stealth-company-75.md
 - Site: não informado na API
 - Provedor de pagamento: Whop (API key)
 - stealthMode: true
 - Revenue: Last 30 days $80.00 | All time $146 | Growth 30d +7900.0% | MRR atual $1.01 | assinaturas ativas 1
-- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
-- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
-- Canais (TrustMRR): vazio
-- Seguidores do fundador no X: 0
-
-## 24. Superscribe.io (superscribe-io)
-- TrustMRR: https://trustmrr.com/startup/superscribe-io.md
-- Site: https://superscribe.io/
-- Provedor de pagamento: Stripe (API key), App Store (API key)
-- stealthMode: false
-- Revenue: Last 30 days $189 | Growth 30d +7763.6% | MRR atual $163 | assinaturas ativas 3
-- Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
-- Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
-- Canais (TrustMRR): SEO, App store optimization, Content marketing, Blog, Google Ads, X / Twitter, LinkedIn, YouTube, Instagram, Cold DM, Partnerships, Referral program, Word of mouth
-- Seguidores do fundador no X: 1,446
-
-## 25. White Elephant Gift Exchange (white-elephant-gift-exchange)
-- TrustMRR: https://trustmrr.com/startup/white-elephant-gift-exchange.md
-- Site: https://whiteelephantgiftexchange.com/
-- Provedor de pagamento: Dodo Payments (API key)
-- stealthMode: false
-- Revenue: Last 30 days $462 | All time $468 | Growth 30d +7740.1% | MRR atual $0.00 | assinaturas ativas 0
 - Diário 30 dias: não disponível (a página pública .md não traz mais a tabela diária)
 - Mensal: não disponível (a página pública .md não traz mais a linha do tempo mensal)
 - Canais (TrustMRR): vazio
