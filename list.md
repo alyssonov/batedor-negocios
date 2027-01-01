@@ -2,6 +2,16 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2027-01-01
+
+Filtro: 25 lidos, 8 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo. Os dias com pagamento não estão disponíveis.
+Mais próximos entre os novos (abaixo de US$ 1 mil):
+- Qoest: $771 em 30 dias, MRR de $4,274 em 20 assinaturas.
+- Notary Ninjas: $600 em 30 dias.
+- SETUPCLAW: $539 em 30 dias (antes da mudança, 99% num dia).
+
+Atualização dos anteriores: Memory Film $12,486, Slane $1,803. Nostalgiebuch e Toingg saíram do top 25.
+
 ## 2026-12-31
 
 Filtro: 25 lidos, 6 stealth eliminados. 2 novos dentro de US$ 1 mil a 20 mil, os dois com **dias não verificados** (o TrustMRR não mostra mais a tabela diária), então nenhum é marcado steal-ready.
