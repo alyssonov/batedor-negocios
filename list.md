@@ -2,6 +2,14 @@
 
 Formato: nome | site | link TrustMRR | receita 30 dias | verificado via | canais | data | nota/25 | steal-ready?
 
+## 2027-01-02
+
+Filtro: 25 lidos, 7 stealth eliminados. 1 novo dentro de US$ 1 mil a 20 mil, com **dias não verificados**, então não é marcado steal-ready.
+
+1. Unholy | https://apps.apple.com/us/app/unholy-ai-character-roleplay/id6840436203 | https://trustmrr.com/startup/unholy | $4,917 (acumulado = 30 dias, app novo) | RevenueCat | vazio | 2027-01-02 | 14/25 + dias ? (pagamentos ?, crescimento 4, encaixe 3, demanda 4, vender só 3) | não verificado (app de iPhone de roleplay com personagens de IA, "dark romance", 18+; MRR de $4,389 em 270 assinaturas; US$ 4,99 por semana, 14,99 por mês ou 49,99 por ano; nota 3,8 com 26 avaliações; **fundador com 6.469 seguidores no X**)
+
+Atualização dos anteriores: Memory Film $13,940.
+
 ## 2027-01-01
 
 Filtro: 25 lidos, 8 stealth eliminados. **Nenhum vencedor novo**: todos os que estão dentro de US$ 1 mil a 20 mil já estavam neste arquivo. Os dias com pagamento não estão disponíveis.
